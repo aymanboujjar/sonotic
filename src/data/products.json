@@ -76,8 +76,13 @@
   },
   {
     "id": "tapis en caoutchouc à pastilles",
-    "name": "Tapis en caoutchouc à pastilles",
+    "name": "Tapis en caoutchouc  pastilles (noir)",
     "image": "/assets/tapis en caoutchouc à pastilles.png"
+  },
+  {
+    "id": "tapis en caoutchouc à pastilles",
+    "name": "Tapis en caoutchouc  pastilles (gris)",
+    "image": "/assets/tapis en caoutchouc gris.jpeg"
   },
   {
     "id": "Collier de serrage a griffe",
@@ -96,7 +101,7 @@
   },
   {
     "id": "tuyau d'aspiration universel renforcé",
-    "name": "tuyau d'aspiration universel renforcé",
+    "name": "Tuyau d'aspiration universel renforcé",
     "image": "/assets/tuyau d'aspiration universel renforcé.webp"
   },
   {
@@ -106,7 +111,12 @@
   },
   {
     "id":"Raccord Viltage",
-    "name":"raccord viltage",
+    "name":"Raccord viltage",
     "image":"/assets/raccord_viltage.jpg"
+  },
+  {
+    "id":"bravo",
+    "name":"Bravo",
+    "image":"/assets/bravo.jpeg"
   }
 ]
