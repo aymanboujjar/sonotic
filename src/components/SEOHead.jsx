@@ -1,64 +1,19 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
+import { useLanguage } from '../contexts/LanguageContext'
+import { headTags } from '../data/seo'
 
-const SEOHead = ({ title, description, keywords }) => {
-  const location = useLocation()
+// Keeps the <head> in step with in-app navigation; the first load already has it from the prerender.
+const SEOHead = () => {
+  const { pathname } = useLocation()
+  const { selectedLanguage } = useLanguage()
 
   useEffect(() => {
-    // Update document title
-    document.title = title || 'SONOTIC - Tuyaux Industriels | Solutions d\'Infrastructure au Maroc'
-
-    // Update or create meta description
-    let metaDescription = document.querySelector('meta[name="description"]')
-    if (!metaDescription) {
-      metaDescription = document.createElement('meta')
-      metaDescription.setAttribute('name', 'description')
-      document.head.appendChild(metaDescription)
-    }
-    metaDescription.setAttribute('content', description || 'SONOTIC - Spécialiste marocain des tuyaux industriels (PVC, HDPE, acier, béton). Solutions fiables pour l\'infrastructure industrielle.')
-
-    // Update or create meta keywords
-    let metaKeywords = document.querySelector('meta[name="keywords"]')
-    if (!metaKeywords) {
-      metaKeywords = document.createElement('meta')
-      metaKeywords.setAttribute('name', 'keywords')
-      document.head.appendChild(metaKeywords)
-    }
-    metaKeywords.setAttribute('content', keywords || 'tuyaux industriels, PVC, HDPE, acier, béton, infrastructure, Maroc, SONOTIC')
-
-    // Update Open Graph tags
-    let ogTitle = document.querySelector('meta[property="og:title"]')
-    if (!ogTitle) {
-      ogTitle = document.createElement('meta')
-      ogTitle.setAttribute('property', 'og:title')
-      document.head.appendChild(ogTitle)
-    }
-    ogTitle.setAttribute('content', title)
-
-    let ogDescription = document.querySelector('meta[property="og:description"]')
-    if (!ogDescription) {
-      ogDescription = document.createElement('meta')
-      ogDescription.setAttribute('property', 'og:description')
-      document.head.appendChild(ogDescription)
-    }
-    ogDescription.setAttribute('content', description)
-
-    let ogUrl = document.querySelector('meta[property="og:url"]')
-    if (!ogUrl) {
-      ogUrl = document.createElement('meta')
-      ogUrl.setAttribute('property', 'og:url')
-      document.head.appendChild(ogUrl)
-    }
-    ogUrl.setAttribute('content', window.location.href)
-  }, [location, title, description, keywords])
+    document.head.querySelectorAll('[data-seo]').forEach((el) => el.remove())
+    document.head.insertAdjacentHTML('beforeend', headTags(pathname.replace(/(.)\/$/, '$1'), selectedLanguage))
+  }, [pathname, selectedLanguage])
 
   return null
 }
 
 export default SEOHead
-
-
-
-
-
-

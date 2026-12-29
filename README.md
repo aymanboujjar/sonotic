@@ -17,22 +17,15 @@ sonotic/
 │   └── assets/          # Images et assets statiques
 ├── src/
 │   ├── components/      # Composants réutilisables
-│   │   ├── Navbar.jsx
-│   │   ├── Footer.jsx
-│   │   ├── Hero.jsx
-│   │   ├── ProductCard.jsx
-│   │   └── SectionTitle.jsx
-│   ├── pages/          # Pages de l'application
-│   │   ├── Home.jsx
-│   │   ├── Products.jsx
-│   │   ├── About.jsx
-│   │   ├── Projects.jsx
-│   │   └── Contact.jsx
-│   ├── data/           # Données JSON
-│   │   └── products.json
-│   ├── App.jsx         # Composant principal
-│   ├── main.jsx        # Point d'entrée
-│   └── index.css       # Styles globaux
+│   ├── contexts/        # Langue courante (lue dans l'URL)
+│   ├── pages/           # Pages de l'application
+│   ├── data/            # Produits, textes FR/EN/AR, FAQ, SEO
+│   ├── styles/          # Styles du site
+│   ├── App.jsx          # Routes
+│   ├── main.jsx         # Point d'entrée navigateur
+│   └── entry-server.jsx # Point d'entrée du pré-rendu
+├── scripts/
+│   └── prerender.js     # Génère le HTML de chaque page, sitemap.xml et llms.txt
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -67,8 +60,10 @@ sonotic/
 - **Accueil** (`/`) - Hero, introduction, aperçu produits, chiffres clés
 - **Produits** (`/products`) - Grille de produits avec filtres
 - **À Propos** (`/about`) - Histoire, mission, vision
-- **Projets** (`/projects`) - Cas d'usage et galerie
-- **Contact** (`/contact`) - Formulaire et informations
+- **Fiche produit** (`/products/:id`)
+- **Contact** (`/contact`) - Formulaire, horaires, plan et FAQ
+
+Chaque page existe en français (`/`), anglais (`/en`) et arabe (`/ar`).
 
 ## 🎨 Design
 
@@ -103,7 +98,7 @@ colors: {
 
 ### Ajout de produits
 
-Modifier `src/data/products.json` avec vos produits.
+Modifier `src/data/products.json` avec vos produits. Leur page, le sitemap et `llms.txt` sont générés au build.
 
 ### Remplacement du logo
 
@@ -113,16 +108,13 @@ Remplacer les références au logo dans `src/components/Navbar.jsx`.
 
 - Les images doivent être placées dans `public/assets/`
 - Les données produits sont dans `src/data/products.json`
-- Le formulaire de contact nécessite un backend pour fonctionner
-- La carte Google Maps nécessite une clé API
+- Le formulaire de contact ouvre WhatsApp ou l'application email du visiteur, sans backend
 
 ## 🌐 Déploiement
 
 Le projet peut être déployé sur :
-- Vercel
-- Netlify
-- GitHub Pages
-- Tout hébergeur supportant les sites statiques
+- Vercel (réglages dans `vercel.json`)
+- Tout hébergeur statique qui sert `dossier/index.html`
 
 ```bash
 npm run build

@@ -1,8 +1,12 @@
 {
-  "rewrites": [
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "redirects": [
     {
-      "source": "/(.*)",
-      "destination": "/"
+      "source": "/projects",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }

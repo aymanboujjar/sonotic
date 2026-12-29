@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, useEffect } from 'react'
+import { createContext, useContext, useEffect } from 'react'
 
 const LanguageContext = createContext()
 
@@ -10,38 +10,18 @@ export const useLanguage = () => {
   return context
 }
 
-export const LanguageProvider = ({ children }) => {
-  const [selectedLanguage, setSelectedLanguage] = useState(() => {
-    // Get from localStorage or default to 'fr'
-    return localStorage.getItem('selectedLanguage') || 'fr'
-  })
-
+// The language comes from the URL (/, /en, /ar) so search engines can index each one.
+export const LanguageProvider = ({ language, children }) => {
   useEffect(() => {
-    // Save to localStorage when language changes
-    localStorage.setItem('selectedLanguage', selectedLanguage)
-    // Update HTML lang attribute
-    document.documentElement.lang = selectedLanguage
-    // Update direction for Arabic
-    if (selectedLanguage === 'ar') {
-      document.documentElement.dir = 'rtl'
-    } else {
-      document.documentElement.dir = 'ltr'
-    }
-  }, [selectedLanguage])
+    document.documentElement.lang = language
+    document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
+  }, [language])
 
-  const changeLanguage = (lang) => {
-    if (['fr', 'ar', 'en'].includes(lang)) {
-      setSelectedLanguage(lang)
-    }
-  }
+  const t = (text) => text[language] ?? text.fr
 
   return (
-    <LanguageContext.Provider value={{ selectedLanguage, changeLanguage }}>
+    <LanguageContext.Provider value={{ selectedLanguage: language, t }}>
       {children}
     </LanguageContext.Provider>
   )
 }
-
-
-
-

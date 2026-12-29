@@ -1,122 +1,371 @@
 [
   {
-    "id": "air-comprime-1",
-    "name": "Tuyau air comprimé",
-    "image": "/assets/tuyau air comprimé.jpg"
+    "id": "tuyau-cristal",
+    "cat": "food",
+    "image": "/assets/tuyau air cristal.jpg",
+    "name": {
+      "fr": "Tuyau Cristal",
+      "en": "Cristal hose",
+      "ar": "أنبوب كريستال"
+    },
+    "desc": {
+      "fr": "Tuyau PVC transparent pour le transfert alimentaire. Sa transparence permet de contrôler l’écoulement d’un coup d’œil.",
+      "en": "Clear PVC hose for food-grade transfer. Its transparency lets you check the flow at a glance.",
+      "ar": "أنبوب PVC شفاف لنقل المواد الغذائية، تتيح شفافيته مراقبة التدفق بنظرة واحدة."
+    }
   },
   {
-    "id": "cristal-1",
-    "name": "Tuyau Cristal",
-    "image": "/assets/tuyau air cristal.jpg"
+    "id": "tuyau-cristaltex",
+    "cat": "food",
+    "image": "/assets/tuyau air cristal alimentaire.jpg",
+    "name": {
+      "fr": "Tuyau Cristaltex",
+      "en": "Cristaltex hose",
+      "ar": "أنبوب كريستالتكس"
+    },
+    "desc": {
+      "fr": "Tuyau alimentaire transparent renforcé par une tresse, pour une meilleure tenue à la pression.",
+      "en": "Clear food-grade hose reinforced with a braid for better pressure resistance.",
+      "ar": "أنبوب غذائي شفاف مقوّى بشبكة مضفورة لمقاومة أفضل للضغط."
+    },
+    "cover": true
   },
   {
-    "id": "cristal-alimentaire-1",
-    "name": "Tuyau Cristaltex",
-    "image": "/assets/tuyau air cristal alimentaire.jpg"
+    "id": "tuyau-air-comprime",
+    "cat": "ind",
+    "image": "/assets/tuyau air comprimé.jpg",
+    "name": {
+      "fr": "Tuyau air comprimé",
+      "en": "Compressed air hose",
+      "ar": "أنبوب الهواء المضغوط"
+    },
+    "desc": {
+      "fr": "Tuyau conçu pour les réseaux d’air comprimé, en atelier comme sur site industriel.",
+      "en": "Hose designed for compressed-air networks, in workshops and on industrial sites.",
+      "ar": "أنبوب مصمّم لشبكات الهواء المضغوط في الورشات والمواقع الصناعية."
+    }
   },
   {
-    "id": "collier-inox-1",
-    "name": "Accessoire – collier de serrage inox",
-    "image": "/assets/collier de serrage inox.jpg"
+    "id": "collier-de-serrage-inox",
+    "cat": "acc",
+    "image": "/assets/collier de serrage inox.jpg",
+    "name": {
+      "fr": "Collier de serrage inox",
+      "en": "Stainless hose clamp",
+      "ar": "طوق شدّ من الفولاذ المقاوم للصدأ"
+    },
+    "desc": {
+      "fr": "Collier de serrage en acier inoxydable pour fixer durablement tuyaux et raccords.",
+      "en": "Stainless steel clamp to secure hoses and fittings for the long term.",
+      "ar": "طوق شدّ من الفولاذ المقاوم للصدأ لتثبيت الأنابيب والوصلات بشكل دائم."
+    }
   },
   {
-    "id": "tuyau-metallique-1",
-    "name": "Tuyau Métalflex",
-    "image": "/assets/Tuyau métallique alimentation convoyeur 30 m.jpg"
+    "id": "tuyau-metalflex",
+    "cat": "ind",
+    "image": "/assets/Tuyau métallique alimentation convoyeur 30 m.jpg",
+    "name": {
+      "fr": "Tuyau Métalflex",
+      "en": "Métalflex hose",
+      "ar": "أنبوب ميتالفليكس"
+    },
+    "desc": {
+      "fr": "Tuyau transparent renforcé par une spirale métallique, qui garde sa forme tout en restant souple.",
+      "en": "Clear hose reinforced with a metal spiral: it keeps its shape while staying flexible.",
+      "ar": "أنبوب شفاف مقوّى بلولب معدني، يحافظ على شكله مع بقائه مرنًا."
+    },
+    "cover": true
   },
   {
-    "id": "raccord-synthetique-1",
-    "name": "Raccord Symétrique",
-    "image": "/assets/Raccord synthétique.webp"
+    "id": "raccord-symetrique",
+    "cat": "acc",
+    "image": "/assets/Raccord synthétique.webp",
+    "name": {
+      "fr": "Raccord symétrique",
+      "en": "Symmetrical coupling",
+      "ar": "وصلة متماثلة"
+    },
+    "desc": {
+      "fr": "Raccord métallique à griffes pour assembler et démonter rapidement vos tuyaux.",
+      "en": "Metal claw coupling to connect and disconnect hoses quickly.",
+      "ar": "وصلة معدنية بمخالب لتركيب الأنابيب وفكّها بسرعة."
+    }
   },
   {
-    "id": "tuyau-spiral-1",
-    "name": "Tuyau spiral",
-    "image": "/assets/Tuyau spiral (gorge).jpg"
+    "id": "tuyau-spiral",
+    "cat": "ind",
+    "image": "/assets/Tuyau spiral (gorge).jpg",
+    "name": {
+      "fr": "Tuyau spiral",
+      "en": "Spiral hose",
+      "ar": "أنبوب لولبي"
+    },
+    "desc": {
+      "fr": "Tuyau souple à spirale rigide, pour les applications d’aspiration et de transfert.",
+      "en": "Flexible hose with a rigid spiral, for suction and transfer applications.",
+      "ar": "أنبوب مرن بلولب صلب لتطبيقات الشفط والنقل."
+    },
+    "cover": true
   },
   {
-    "id": "oxygene-acetylene-1",
-    "name": "Rouge et bleu – tuyau oxygène / acétylène",
-    "image": "/assets/Rouge et bleu – tuyau oxygène - acétylène - rouge.webp"
+    "id": "tuyau-oxygene-acetylene",
+    "cat": "ind",
+    "image": "/assets/Rouge et bleu – tuyau oxygène - acétylène - rouge.webp",
+    "name": {
+      "fr": "Tuyau oxygène / acétylène",
+      "en": "Oxygen / acetylene hose",
+      "ar": "أنبوب الأكسجين / الأسيتيلين"
+    },
+    "desc": {
+      "fr": "Tuyaux rouge et bleu pour distinguer clairement les gaz des postes oxyacétyléniques.",
+      "en": "Red and blue hoses that clearly tell the gases apart on oxy-acetylene equipment.",
+      "ar": "أنابيب حمراء وزرقاء للتمييز بوضوح بين غازات معدات اللحام بالأكسجين والأسيتيلين."
+    }
   },
   {
-    "id": "tapis-caoutchouc-1",
-    "name": "Tapis caoutchouc strié ",
-    "image": "/assets/Tapis caoutchouc strié (largeur 180 cm, longueur 10 cm).webp"
+    "id": "tapis-caoutchouc-strie",
+    "cat": "rub",
+    "image": "/assets/Tapis caoutchouc strié (largeur 180 cm, longueur 10 cm).webp",
+    "name": {
+      "fr": "Tapis caoutchouc strié",
+      "en": "Ribbed rubber mat",
+      "ar": "بساط مطاطي مخطط"
+    },
+    "desc": {
+      "fr": "Tapis en caoutchouc à surface striée, livré en rouleau, pour la protection des sols.",
+      "en": "Ribbed rubber matting supplied in rolls to protect floors.",
+      "ar": "بساط مطاطي بسطح مخطط على شكل لفائف لحماية الأرضيات."
+    }
   },
   {
-    "id": "tuyau-arrosage-1",
-    "name": "Tuyau d'arrosage",
-    "image": "/assets/Tuyau d'arrosage longueur 50 m.webp"
+    "id": "tuyau-d-arrosage",
+    "cat": "ind",
+    "image": "/assets/Tuyau d'arrosage longueur 50 m.webp",
+    "name": {
+      "fr": "Tuyau d’arrosage",
+      "en": "Garden hose",
+      "ar": "أنبوب الري"
+    },
+    "desc": {
+      "fr": "Tuyau souple renforcé par une tresse, pour l’arrosage et le nettoyage.",
+      "en": "Flexible braided hose for watering and cleaning.",
+      "ar": "أنبوب مرن مقوّى بشبكة مضفورة للري والتنظيف."
+    }
   },
   {
-    "id": "tuyau-janica-1",
-    "name": "Tuyau Pompier plat",
-    "image": "/assets/Tuyau Jamaica"
+    "id": "tuyau-pompier-plat",
+    "cat": "ind",
+    "image": "/assets/tuyau-pompier-plat.jpg",
+    "name": {
+      "fr": "Tuyau pompier plat",
+      "en": "Lay-flat fire hose",
+      "ar": "أنبوب إطفاء مسطح"
+    },
+    "desc": {
+      "fr": "Tuyau plat qui s’enroule facilement et prend peu de place au rangement.",
+      "en": "Lay-flat hose that rolls up easily and takes little storage space.",
+      "ar": "أنبوب مسطح سهل اللف ولا يشغل حيزًا كبيرًا عند التخزين."
+    }
   },
   {
-    "id": "pvc-alimentaire-1",
-    "name": "Tuyau de Ventilation en Polyuréthane",
-    "image": "/assets/Tuyau PVC alimentaire longueur 10 m.jpg"
+    "id": "tuyau-ventilation-polyurethane",
+    "cat": "ind",
+    "image": "/assets/Tuyau PVC alimentaire longueur 10 m.jpg",
+    "name": {
+      "fr": "Tuyau de ventilation en polyuréthane",
+      "en": "Polyurethane ventilation hose",
+      "ar": "أنبوب تهوية من البولي يوريثان"
+    },
+    "desc": {
+      "fr": "Gaine souple en polyuréthane à spirale, pour la ventilation et l’extraction d’air.",
+      "en": "Flexible spiral polyurethane duct for ventilation and air extraction.",
+      "ar": "أنبوب مرن من البولي يوريثان بلولب للتهوية وسحب الهواء."
+    },
+    "cover": true
   },
   {
-    "id": "tuyau-radiateur-1",
-    "name": "Durite caoutchouc en EPDM",
-    "image": "/assets/Tuyau radiateur en caoutchouc.png"
+    "id": "durite-caoutchouc-epdm",
+    "cat": "rub",
+    "image": "/assets/Tuyau radiateur en caoutchouc.png",
+    "name": {
+      "fr": "Durite caoutchouc en EPDM",
+      "en": "EPDM rubber hose",
+      "ar": "خرطوم مطاطي EPDM"
+    },
+    "desc": {
+      "fr": "Durite en caoutchouc EPDM pour les circuits de fluides et de refroidissement.",
+      "en": "EPDM rubber hose for fluid and cooling circuits.",
+      "ar": "خرطوم من مطاط EPDM لدوائر السوائل والتبريد."
+    },
+    "cover": true
   },
   {
-    "id": "spiral-1",
-    "name": "Tapis caoutchouc simple S.B.R",
-    "image": "/assets/Spiral.jpg"
+    "id": "tapis-caoutchouc-sbr",
+    "cat": "rub",
+    "image": "/assets/Spiral.jpg",
+    "name": {
+      "fr": "Tapis caoutchouc simple S.B.R",
+      "en": "Plain S.B.R rubber mat",
+      "ar": "بساط مطاطي بسيط S.B.R"
+    },
+    "desc": {
+      "fr": "Tapis lisse en caoutchouc SBR, livré en rouleau, pour ateliers et locaux techniques.",
+      "en": "Smooth SBR rubber matting in rolls for workshops and technical rooms.",
+      "ar": "بساط أملس من مطاط SBR على شكل لفائف للورشات والمرافق التقنية."
+    },
+    "cover": true
   },
   {
-    "id": "tuyaux-orange-winner",
-    "name": "Tuyaux orange winner",
-    "image": "/assets/tuyaux orange winner.jpeg"
+    "id": "tuyau-orange-winner",
+    "cat": "ind",
+    "image": "/assets/tuyaux orange winner.jpeg",
+    "name": {
+      "fr": "Tuyau orange Winner",
+      "en": "Winner orange hose",
+      "ar": "أنبوب وينر البرتقالي"
+    },
+    "desc": {
+      "fr": "Tuyau d’arrosage orange anti-torsion, renforcé par une tresse.",
+      "en": "Orange anti-twist watering hose, reinforced with a braid.",
+      "ar": "أنبوب ري برتقالي مضاد للالتواء ومقوّى بشبكة مضفورة."
+    }
   },
   {
-    "id": "tapis-caoutchouc-pastilles-noir",
-    "name": "Tapis en caoutchouc  pastilles (noir)",
-    "image": "/assets/tapis en caoutchouc à pastilles.png"
+    "id": "tapis-pastilles-noir",
+    "cat": "rub",
+    "image": "/assets/tapis en caoutchouc à pastilles.png",
+    "name": {
+      "fr": "Tapis en caoutchouc à pastilles (noir)",
+      "en": "Studded rubber mat (black)",
+      "ar": "بساط مطاطي بأقراص (أسود)"
+    },
+    "desc": {
+      "fr": "Tapis en caoutchouc noir à relief pastillé, pour les zones de passage.",
+      "en": "Black rubber mat with a studded surface for walkways.",
+      "ar": "بساط مطاطي أسود بسطح ذي أقراص بارزة لمناطق المرور."
+    },
+    "cover": true
   },
   {
-    "id": "tapis-caoutchouc-pastilles-gris",
-    "name": "Tapis en caoutchouc  pastilles (gris)",
-    "image": "/assets/tapis en caoutchouc gris.jpeg"
+    "id": "tapis-pastilles-gris",
+    "cat": "rub",
+    "image": "/assets/tapis en caoutchouc gris.jpeg",
+    "name": {
+      "fr": "Tapis en caoutchouc à pastilles (gris)",
+      "en": "Studded rubber mat (grey)",
+      "ar": "بساط مطاطي بأقراص (رمادي)"
+    },
+    "desc": {
+      "fr": "Tapis en caoutchouc gris à relief pastillé, pour les zones de passage.",
+      "en": "Grey rubber mat with a studded surface for walkways.",
+      "ar": "بساط مطاطي رمادي بسطح ذي أقراص بارزة لمناطق المرور."
+    },
+    "cover": true
   },
   {
-    "id": "Collier de serrage a griffe",
-    "name": "Collier de serrage a griffe",
-    "image": "/assets/collier de serrage.jpg"
+    "id": "collier-de-serrage-a-griffe",
+    "cat": "acc",
+    "image": "/assets/collier de serrage.jpg",
+    "name": {
+      "fr": "Collier de serrage à griffe",
+      "en": "Claw hose clamp",
+      "ar": "طوق شدّ بمخالب"
+    },
+    "desc": {
+      "fr": "Collier en deux parties à serrage par boulons, pour maintenir fermement le tuyau sur son raccord.",
+      "en": "Two-part bolted clamp that holds the hose firmly on its fitting.",
+      "ar": "طوق من جزأين يُشد بالبراغي لتثبيت الأنبوب بإحكام على الوصلة."
+    }
   },
   {
-    "id": "Mousse caoutchouc  adhésif",
-    "name": "Mousse caoutchouc  adhésif",
-    "image": "/assets/ruban adhésif en mousse de caoutchouc.jpg"
+    "id": "mousse-caoutchouc-adhesive",
+    "cat": "rub",
+    "image": "/assets/ruban adhésif en mousse de caoutchouc.jpg",
+    "name": {
+      "fr": "Mousse caoutchouc adhésive",
+      "en": "Adhesive rubber foam",
+      "ar": "رغوة مطاطية لاصقة"
+    },
+    "desc": {
+      "fr": "Bande de mousse caoutchouc avec face adhésive, pour l’étanchéité et le calfeutrage.",
+      "en": "Rubber foam strip with an adhesive side for sealing and draught-proofing.",
+      "ar": "شريط رغوة مطاطية بوجه لاصق للعزل وسد الفراغات."
+    }
   },
   {
-    "id": "Mousse caoutchouc non adhésif",
-    "name": "Mousse caoutchouc non adhésif",
-    "image": "/assets/rouleau de feuille de mousse de caoutchouc EPDMnéoprène.jpg"
+    "id": "mousse-caoutchouc-non-adhesive",
+    "cat": "rub",
+    "image": "/assets/rouleau de feuille de mousse de caoutchouc EPDMnéoprène.jpg",
+    "name": {
+      "fr": "Mousse caoutchouc non adhésive",
+      "en": "Non-adhesive rubber foam",
+      "ar": "رغوة مطاطية غير لاصقة"
+    },
+    "desc": {
+      "fr": "Bande de mousse caoutchouc sans adhésif, à découper selon le besoin.",
+      "en": "Rubber foam strip without adhesive, to cut as needed.",
+      "ar": "شريط رغوة مطاطية بدون لاصق يُقطع حسب الحاجة."
+    }
   },
   {
-    "id": "tuyau d'aspiration universel renforcé",
-    "name": "Tuyau d'aspiration universel renforcé",
-    "image": "/assets/tuyau d'aspiration universel renforcé.webp"
+    "id": "tuyau-aspiration-renforce",
+    "cat": "ind",
+    "image": "/assets/tuyau d'aspiration universel renforcé.webp",
+    "name": {
+      "fr": "Tuyau d’aspiration universel renforcé",
+      "en": "Reinforced universal suction hose",
+      "ar": "أنبوب شفط عام مقوّى"
+    },
+    "desc": {
+      "fr": "Tuyau annelé et renforcé pour l’aspiration, souple et facile à manipuler.",
+      "en": "Corrugated, reinforced suction hose, flexible and easy to handle.",
+      "ar": "أنبوب شفط مضلّع ومقوّى، مرن وسهل الاستعمال."
+    },
+    "cover": true
   },
   {
-    "id" :"Bouchon raccord",
-    "name":"Bouchon raccord",
-    "image":"/assets/Bouchon_raccord.webp"
+    "id": "bouchon-raccord",
+    "cat": "acc",
+    "image": "/assets/Bouchon_raccord.webp",
+    "name": {
+      "fr": "Bouchon raccord",
+      "en": "Coupling cap",
+      "ar": "سدادة وصلة"
+    },
+    "desc": {
+      "fr": "Bouchon métallique avec chaînette pour fermer et protéger un raccord.",
+      "en": "Metal cap with chain to close and protect a coupling.",
+      "ar": "سدادة معدنية بسلسلة لإغلاق الوصلة وحمايتها."
+    }
   },
   {
-    "id":"Raccord Viltage",
-    "name":"Raccord viltage",
-    "image":"/assets/raccord_viltage.jpg"
+    "id": "raccord-viltage",
+    "cat": "acc",
+    "image": "/assets/raccord_viltage.jpg",
+    "name": {
+      "fr": "Raccord viltage",
+      "en": "Viltage coupling",
+      "ar": "وصلة فيلتاج"
+    },
+    "desc": {
+      "fr": "Raccord métallique fileté à griffes, pour relier un tuyau à une installation.",
+      "en": "Threaded metal claw coupling to connect a hose to an installation.",
+      "ar": "وصلة معدنية ملولبة بمخالب لربط الأنبوب بالتجهيزات."
+    }
   },
   {
-    "id":"bravo",
-    "name":"Bravo",
-    "image":"/assets/bravo.jpeg"
+    "id": "bravo",
+    "cat": "ind",
+    "image": "/assets/bravo.jpeg",
+    "name": {
+      "fr": "Bravo",
+      "en": "Bravo",
+      "ar": "برافو"
+    },
+    "desc": {
+      "fr": "Tuyau orange renforcé par une tresse. Contactez-nous pour connaître ses usages.",
+      "en": "Orange hose reinforced with a braid. Contact us to learn about its uses.",
+      "ar": "أنبوب برتقالي مقوّى بشبكة مضفورة. اتصلوا بنا لمعرفة استعمالاته."
+    }
   }
 ]

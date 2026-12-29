@@ -1,473 +1,806 @@
 export const translations = {
   nav: {
-    home: { fr: 'Accueil', ar: 'الرئيسية', en: 'Home' },
-    products: { fr: 'Produits', ar: 'المنتجات', en: 'Products' },
-    about: { fr: 'À Propos', ar: 'من نحن', en: 'About' },
-    projects: { fr: 'Projets', ar: 'المشاريع', en: 'Projects' },
-    contact: { fr: 'Contact', ar: 'اتصل بنا', en: 'Contact' },
+    home: {
+      fr: "Accueil",
+      en: "Home",
+      ar: "الرئيسية"
+    },
+    products: {
+      fr: "Produits",
+      en: "Products",
+      ar: "المنتجات"
+    },
+    about: {
+      fr: "Entreprise",
+      en: "Company",
+      ar: "الشركة"
+    },
+    contact: {
+      fr: "Contact",
+      en: "Contact",
+      ar: "اتصل بنا"
+    },
+    menu: {
+      fr: "Menu",
+      en: "Menu",
+      ar: "القائمة"
+    },
+    close: {
+      fr: "Fermer",
+      en: "Close",
+      ar: "إغلاق"
+    },
+    language: {
+      fr: "Langue",
+      en: "Language",
+      ar: "اللغة"
+    }
   },
-  home: {
-    heroTitle: {
-      fr: 'Sonotic, qualité, fiabilité, durabilité',
-      ar: 'سونوتيك, الجودة, الموثوقية, المستدامة',
-      en: 'Sonotic, quality, reliability, durability',
-    },
-    heroSubtitle: {
-      fr: "Spécialiste marocain des tuyaux industriels et alimentaires pour l'infrastructure moderne",
-      ar: 'متخصص مغربي في الأنابيب الصناعية والغذائية للبنية التحتية الحديثة',
-      en: 'Moroccan specialist in industrial and food pipes for modern infrastructure',
-    },
-    welcomeTitle: {
-      fr: 'Bienvenue chez SONOTIC',
-      ar: 'مرحباً بكم في SONOTIC',
-      en: 'Welcome to SONOTIC',
-    },
-    welcomeBadge: {
-      fr: 'Leader au Maroc depuis 25 ans',
-      ar: 'رائد في المغرب منذ 25 عاماً',
-      en: 'Leader in Morocco for 25 years',
-    },  
-    intro1: {
-      fr: "Depuis plus de 25 ans, SONOTIC est le partenaire de confiance pour tous vos besoins en tuyaux industriels et alimentaires au Maroc. Nous fournissons des solutions durables et performantes pour l'approvisionnement en eau, l'assainissement, l'irrigation et les infrastructures industrielles.",
-      ar: 'منذ أكثر من 25 عاماً، SONOTIC هو الشريك الموثوق لجميع احتياجاتك من الأنابيب الصناعية في المغرب. نقدم حلولاً مستدامة وفعالة لتوفير المياه والصرف الصحي والري والبنية التحتية الصناعية.',
-      en: 'For over 25 years, SONOTIC has been the trusted partner for all your industrial pipe needs in Morocco. We provide durable and efficient solutions for water supply, sanitation, irrigation, and industrial infrastructure.',
-    },
-    intro2: {
-      fr: "Notre expertise couvre une large gamme de matériaux : PVC, HDPE, acier et béton, répondant aux normes internationales et marocaines les plus strictes.",
-      ar: 'تغطي خبرتنا مجموعة واسعة من المواد: PVC و HDPE والصلب والخرسانة، متوافقة مع أشد المعايير الدولية صرامة.',
-      en: 'Our expertise covers a wide range of materials: PVC, HDPE, steel, and concrete, meeting the strictest international and Moroccan standards.',
-    },
-    productsTitle: {
-      fr: 'Nos Produits',
-      ar: 'منتجاتنا',
-      en: 'Our Products',
-    },
-    productsSubtitle: {
-      fr: 'Découvrez notre gamme complète de tuyaux industriels et alimentaires de qualité supérieure',
-      ar: 'اكتشف مجموعتنا الكاملة من الأنابيب الصناعية والغذائية عالية الجودة',
-      en: 'Discover our complete range of high-quality industrial and food pipes',
-    },
-    seeAllProducts: {
-      fr: 'Voir  les produits',
-      ar: 'عرض  المنتجات',
-      en: 'See  products',
-    },
-    whyChooseTitle: {
-      fr: 'Pourquoi Choisir SONOTIC',
-      ar: 'لماذا تختار SONOTIC',
-      en: 'Why Choose SONOTIC',
-    },
-    whyChooseSubtitle: {
-      fr: 'Des avantages qui font la différence',
-      ar: 'مزايا تحدث الفرق',
-      en: 'Advantages that make the difference',
-    },
-    features: {
-      quality: {
-        title: { fr: 'Qualité Certifiée', ar: 'جودة معتمدة', en: 'Certified Quality' },
-        desc: {
-          fr: 'Produits conformes aux normes internationales et marocaines ISO 9001',
-          ar: 'منتجات متوافقة مع المعايير الدولية والمغربية ISO 9001',
-          en: 'Products compliant with international and Moroccan ISO 9001 standards',
-        },
-      },
-      delivery: {
-        title: { fr: 'Livraison Rapide', ar: 'تسليم سريع', en: 'Fast Delivery' },
-        desc: {
-          fr: 'Service de livraison efficace dans tout le Maroc',
-          ar: 'خدمة توصيل فعالة في جميع أنحاء المغرب',
-          en: 'Efficient delivery service throughout Morocco',
-        },
-      },
-      support: {
-        title: { fr: 'Support Technique', ar: 'الدعم الفني', en: 'Technical Support' },
-        desc: {
-          fr: "Équipe d'experts à votre disposition pour vous conseiller",
-          ar: 'فريق من الخبراء في خدمتك لتقديم المشورة',
-          en: 'Team of experts at your disposal to advise you',
-        },
-      },
-      custom: {
-        title: { fr: 'Solutions Sur Mesure', ar: 'حلول مخصصة', en: 'Custom Solutions' },
-        desc: {
-          fr: 'Adaptation à vos besoins spécifiques et projets personnalisés',
-          ar: 'التكيف مع احتياجاتك الخاصة والمشاريع المخصصة',
-          en: 'Adaptation to your specific needs and personalized projects',
-        },
-      },
-    },
-    testimonialsTitle: {
-      fr: 'Témoignages Clients',
-      ar: 'شهادات العملاء',
-      en: 'Client Testimonials',
-    },
-    testimonialsSubtitle: {
-      fr: 'Ce que nos clients disent de nous',
-      ar: 'ماذا يقول عملاؤنا عنا',
-      en: 'What our clients say about us',
-    },
-  },
-  products: {
-    title: { fr: 'Nos Produits', ar: 'منتجاتنا', en: 'Our Products' },
-    subtitle: {
-      fr: 'Voici quelques-uns de nos produits - Solutions complètes pour tous vos besoins en tuyaux industriels et alimentaires',
-      ar: 'إليك بعض منتجاتنا - حلول شاملة لجميع احتياجاتك من الأنابيب الصناعية والغذائية',
-      en: 'Here are some of our products - Complete solutions for all your industrial and food pipe needs',
-    },
-    importedFromItaly: {
-      fr: 'Produits importés d\'Italie',
-      ar: 'منتجات مستوردة من إيطاليا',
-      en: 'Products imported from Italy',
-    },
-    all: { fr: 'Tous', ar: 'الكل', en: 'All' },
-    found: {
-      fr: 'produit trouvé',
-      ar: 'منتج موجود',
-      en: 'product found',
-    },
-    foundPlural: {
-      fr: 'produits trouvés',
-      ar: 'منتجات موجودة',
-      en: 'products found',
-    },
-    seeDetails: {
-      fr: 'Voir détails',
-      ar: 'عرض التفاصيل',
-      en: 'See details',
-    },
-    moreProductsTitle: {
-      fr: 'Besoin de plus de produits ?',
-      ar: 'تحتاج المزيد من المنتجات؟',
-      en: 'Need more products?',
-    },
-    moreProductsSubtitle: {
-      fr: 'Nous proposons une large gamme de tuyaux industriels et alimentaires. Contactez-nous pour découvrir tous nos produits disponibles.',
-      ar: 'نقدم مجموعة واسعة من الأنابيب الصناعية والغذائية. اتصل بنا لاكتشاف جميع منتجاتنا المتاحة.',
-      en: 'We offer a wide range of industrial and food pipes. Contact us to discover all our available products.',
+  common: {
+    call: {
+      fr: "Appeler",
+      en: "Call",
+      ar: "اتصلوا بنا"
     },
     contactUs: {
-      fr: 'Contactez-nous',
-      ar: 'اتصل بنا',
-      en: 'Contact Us',
+      fr: "Contactez-nous",
+      en: "Contact us",
+      ar: "اتصلوا بنا"
     },
+    catalogue: {
+      fr: "Voir le catalogue",
+      en: "View catalogue",
+      ar: "تصفح الكتالوج"
+    },
+    madeBy: {
+      fr: "Site réalisé par",
+      en: "Website by",
+      ar: "تصميم وتطوير"
+    },
+    rights: {
+      fr: "Tous droits réservés",
+      en: "All rights reserved",
+      ar: "جميع الحقوق محفوظة"
+    },
+    footer: {
+      fr: "Spécialiste marocain des tuyaux industriels et alimentaires. Solutions fiables pour l'infrastructure moderne.",
+      en: "Moroccan specialist in industrial and food-grade hoses. Reliable solutions for modern infrastructure.",
+      ar: "متخصص مغربي في الأنابيب الصناعية والغذائية. حلول موثوقة للبنيات التحتية الحديثة."
+    },
+    navigation: {
+      fr: "Navigation",
+      en: "Navigation",
+      ar: "التصفح"
+    },
+    drain: {
+      fr: "Vider le réseau",
+      en: "Drain the network",
+      ar: "تفريغ الشبكة"
+    },
+    prev: {
+      fr: "Précédent",
+      en: "Previous",
+      ar: "السابق"
+    },
+    next: {
+      fr: "Suivant",
+      en: "Next",
+      ar: "التالي"
+    }
+  },
+  home: {
+    inCatalogue: {
+      fr: "Produits au catalogue",
+      en: "Products in catalogue",
+      ar: "منتجات في الكتالوج"
+    },
+    figure: {
+      fr: "Le point de départ",
+      en: "The starting point",
+      ar: "نقطة الانطلاق"
+    },
+    kicker: {
+      fr: "Casablanca · depuis plus de 25 ans",
+      en: "Casablanca · for more than 25 years",
+      ar: "الدار البيضاء · منذ أكثر من 25 سنة"
+    },
+    title: {
+      fr: [
+        "Qualité,",
+        "fiabilité,",
+        "durabilité."
+      ],
+      en: [
+        "Quality,",
+        "reliability,",
+        "durability."
+      ],
+      ar: [
+        "جودة،",
+        "موثوقية،",
+        "ديمومة."
+      ]
+    },
+    lead: {
+      fr: "Spécialiste marocain des tuyaux industriels et alimentaires pour l'infrastructure moderne.",
+      en: "Moroccan specialist in industrial and food-grade hoses for modern infrastructure.",
+      ar: "متخصص مغربي في الأنابيب الصناعية والغذائية للبنيات التحتية الحديثة."
+    },
+    experience: {
+      fr: "Expérience",
+      en: "Experience",
+      ar: "الخبرة"
+    },
+    origin: {
+      fr: "Origine",
+      en: "Origin",
+      ar: "المصدر"
+    },
+    italy: {
+      fr: "Italie",
+      en: "Italy",
+      ar: "إيطاليا"
+    },
+    standards: {
+      fr: "Normes",
+      en: "Standards",
+      ar: "المعايير"
+    },
+    delivery: {
+      fr: "Livraison",
+      en: "Delivery",
+      ar: "التوصيل"
+    },
+    morocco: {
+      fr: "Maroc",
+      en: "Morocco",
+      ar: "المغرب"
+    },
+    welcome: {
+      fr: "Bienvenue chez SONOTIC",
+      en: "Welcome to SONOTIC",
+      ar: "مرحبًا بكم في سونوتيك"
+    },
+    statement: {
+      fr: [
+        "Depuis plus de 25 ans,",
+        "le partenaire de confiance",
+        "pour tous vos besoins en tuyaux industriels et alimentaires au Maroc."
+      ],
+      en: [
+        "For more than 25 years,",
+        "the trusted partner",
+        "for all your industrial and food-grade hose needs in Morocco."
+      ],
+      ar: [
+        "منذ أكثر من 25 سنة،",
+        "الشريك الموثوق",
+        "لجميع احتياجاتكم من الأنابيب الصناعية والغذائية في المغرب."
+      ]
+    },
+    years: {
+      fr: "Années d'expertise",
+      en: "Years of expertise",
+      ar: "سنوات الخبرة"
+    },
+    materials: {
+      fr: "Matériaux",
+      en: "Materials",
+      ar: "المواد"
+    },
+    sectors: {
+      fr: "Secteurs",
+      en: "Sectors",
+      ar: "القطاعات"
+    },
+    sectorsServed: {
+      fr: "Secteurs servis",
+      en: "Sectors served",
+      ar: "القطاعات"
+    },
+    catalogue: {
+      fr: "Le catalogue",
+      en: "The catalogue",
+      ar: "الكتالوج"
+    },
+    products: {
+      fr: "Nos produits",
+      en: "Our products",
+      ar: "منتجاتنا"
+    },
+    drag: {
+      fr: "Glissez",
+      en: "Drag",
+      ar: "اسحبوا"
+    },
+    materialsLabel: {
+      fr: "Expertise matériaux",
+      en: "Material expertise",
+      ar: "خبرة في المواد"
+    },
+    materialsTitle: {
+      fr: [
+        "Le bon matériau,",
+        "pour chaque usage."
+      ],
+      en: [
+        "The right material,",
+        "for every use."
+      ],
+      ar: [
+        "المادة المناسبة",
+        "لكل استعمال."
+      ]
+    },
+    materialsText: {
+      fr: "Coupes transversales comparées : l'épaisseur de paroi illustre le caractère de chaque matériau.",
+      en: "Compared cross-sections: wall thickness illustrates the character of each material.",
+      ar: "مقاطع عرضية للمقارنة: سُمك الجدار يوضّح طبيعة كل مادة."
+    },
+    sectorsTitle: {
+      fr: [
+        "Partout où il faut",
+        "que ça circule."
+      ],
+      en: [
+        "Wherever things",
+        "need to flow."
+      ],
+      ar: [
+        "حيثما يجب",
+        "أن يتدفّق كل شيء."
+      ]
+    }
+  },
+  cta: {
+    label: {
+      fr: "Contact",
+      en: "Contact",
+      ar: "اتصل بنا"
+    },
+    title: {
+      fr: [
+        "Un projet ?",
+        "Ouvrons la vanne."
+      ],
+      en: [
+        "A project?",
+        "Let’s open the valve."
+      ],
+      ar: [
+        "لديكم مشروع؟",
+        "لنفتح الصمّام."
+      ]
+    },
+    text: {
+      fr: "Décrivez votre besoin : notre équipe vous conseille.",
+      en: "Tell us what you need: our team will advise you.",
+      ar: "صفوا حاجتكم: فريقنا يقدّم لكم المشورة."
+    }
+  },
+  products: {
+    search: {
+      fr: "Rechercher un produit",
+      en: "Search for a product",
+      ar: "ابحثوا عن منتج"
+    },
+    clear: {
+      fr: "Effacer la recherche",
+      en: "Clear search",
+      ar: "مسح البحث"
+    },
+    none: {
+      fr: "Aucun produit ne correspond. Essayez un autre mot, ou décrivez-nous votre besoin.",
+      en: "No product matches. Try another word, or tell us what you need.",
+      ar: "لا يوجد منتج مطابق. جربوا كلمة أخرى أو أخبرونا بحاجتكم."
+    },
+    related: {
+      fr: "Dans la même famille",
+      en: "In the same range",
+      ar: "من نفس الفئة"
+    },
+    seeRange: {
+      fr: "Voir toute la famille",
+      en: "See the full range",
+      ar: "عرض الفئة كاملة"
+    },
+    title: {
+      fr: [
+        "Le",
+        "catalogue"
+      ],
+      en: [
+        "The",
+        "catalogue"
+      ],
+      ar: [
+        "",
+        "الكتالوج"
+      ]
+    },
+    lead: {
+      fr: "Découvrez notre gamme de tuyaux industriels et alimentaires, raccords et caoutchouc.",
+      en: "Discover our range of industrial and food-grade hoses, fittings and rubber.",
+      ar: "اكتشفوا تشكيلتنا من الأنابيب الصناعية والغذائية والوصلات والمطاط."
+    },
+    filters: {
+      fr: "Filtres",
+      en: "Filters",
+      ar: "التصفية"
+    },
+    cats: {
+      all: {
+        fr: "Tous",
+        en: "All",
+        ar: "الكل"
+      },
+      food: {
+        fr: "Alimentaire",
+        en: "Food-grade",
+        ar: "غذائي"
+      },
+      ind: {
+        fr: "Industrie",
+        en: "Industry",
+        ar: "صناعي"
+      },
+      acc: {
+        fr: "Accessoires",
+        en: "Accessories",
+        ar: "إكسسوارات"
+      },
+      rub: {
+        fr: "Caoutchouc",
+        en: "Rubber",
+        ar: "مطاط"
+      }
+    },
+    ask: {
+      fr: "Demander des informations",
+      en: "Ask about this product",
+      ar: "اطلبوا معلومات"
+    },
+    neighbours: {
+      fr: "Continuer la visite",
+      en: "Keep exploring",
+      ar: "تابعوا الجولة"
+    },
+    specs: [
+      [
+        {
+          fr: "Origine",
+          en: "Origin",
+          ar: "المصدر"
+        },
+        {
+          fr: "Importé d’Italie",
+          en: "Imported from Italy",
+          ar: "مستورد من إيطاليا"
+        }
+      ],
+      [
+        {
+          fr: "Normes",
+          en: "Standards",
+          ar: "المعايير"
+        },
+        {
+          fr: "Conforme ISO 9001",
+          en: "ISO 9001 compliant",
+          ar: "مطابق لـ ISO 9001"
+        }
+      ],
+      [
+        {
+          fr: "Diamètres",
+          en: "Diameters",
+          ar: "الأقطار"
+        },
+        {
+          fr: "Sur demande",
+          en: "On request",
+          ar: "حسب الطلب"
+        }
+      ],
+      [
+        {
+          fr: "Conditionnement",
+          en: "Packaging",
+          ar: "التعبئة"
+        },
+        {
+          fr: "Sur demande",
+          en: "On request",
+          ar: "حسب الطلب"
+        }
+      ],
+      [
+        {
+          fr: "Livraison",
+          en: "Delivery",
+          ar: "التوصيل"
+        },
+        {
+          fr: "Tout le Maroc",
+          en: "All of Morocco",
+          ar: "كل المغرب"
+        }
+      ]
+    ]
   },
   about: {
-    title: {
-      fr: 'À Propos de SONOTIC',
-      ar: 'حول SONOTIC',
-      en: 'About SONOTIC',
+    photo: {
+      fr: "Le magasin SONOTIC à Casablanca : tuyaux, rouleaux et tapis en stock derrière la vitrine.",
+      en: "The SONOTIC shop in Casablanca, with hoses, rolls and mats in stock behind the window.",
+      ar: "متجر سونوتيك بالدار البيضاء، وتظهر الأنابيب واللفائف خلف الواجهة."
     },
-    subtitle: {
-      fr: "Votre partenaire de confiance pour l'infrastructure industrielle au Maroc",
-      ar: 'شريكك الموثوق للبنية التحتية الصناعية في المغرب',
-      en: 'Your trusted partner for industrial infrastructure in Morocco',
+    visit: {
+      fr: "Le magasin, Roches Noires, Casablanca",
+      en: "The shop, Roches Noires, Casablanca",
+      ar: "المتجر، روش نوار، الدار البيضاء"
+    },
+    title: {
+      fr: [
+        "Depuis plus de",
+        "25 ans."
+      ],
+      en: [
+        "For more than",
+        "25 years."
+      ],
+      ar: [
+        "منذ أكثر من",
+        "25 سنة."
+      ]
+    },
+    lead: {
+      fr: "SONOTIC SARLAU, spécialiste marocain des tuyaux industriels et alimentaires, basé à Casablanca.",
+      en: "SONOTIC SARLAU, Moroccan specialist in industrial and food-grade hoses, based in Casablanca.",
+      ar: "سونوتيك SARLAU، متخصص مغربي في الأنابيب الصناعية والغذائية، مقرّه الدار البيضاء."
+    },
+    big: {
+      fr: "Le partenaire de confiance des infrastructures marocaines.",
+      en: "The trusted partner of Moroccan infrastructure.",
+      ar: "الشريك الموثوق للبنيات التحتية المغربية."
     },
     historyTitle: {
-      fr: 'Notre Histoire',
-      ar: 'تاريخنا',
-      en: 'Our History',
-    },
-    historySubtitle: {
-      fr: "Un parcours de croissance et d'excellence",
-      ar: 'رحلة من النمو والتميز',
-      en: 'A journey of growth and excellence',
+      fr: "Notre Histoire",
+      ar: "تاريخنا",
+      en: "Our History"
     },
     history1: {
       fr: "Créée en 2016 sur la base de plus de 25 ans d'expertise, la société SONOTIC s'impose aujourd'hui comme un acteur de référence dans l'importation et la distribution de tuyaux industriels et alimentaires, ainsi que de tapis en caoutchouc, au service des secteurs les plus exigeants au Maroc.",
-      ar: 'تأسست في عام 2016 على أساس أكثر من 25 عاماً من الخبرة، تفرض شركة SONOTIC نفسها اليوم كفاعل مرجعي في استيراد وتوزيع الأنابيب الصناعية والغذائية، وكذلك أغطية المطاط، في خدمة القطاعات الأكثر تطلباً في المغرب.',
-      en: 'Founded in 2016 based on more than 25 years of expertise, SONOTIC has established itself today as a reference player in the import and distribution of industrial and food pipes, as well as rubber mats, serving the most demanding sectors in Morocco.',
+      ar: "تأسست في عام 2016 على أساس أكثر من 25 عاماً من الخبرة، تفرض شركة SONOTIC نفسها اليوم كفاعل مرجعي في استيراد وتوزيع الأنابيب الصناعية والغذائية، وكذلك أغطية المطاط، في خدمة القطاعات الأكثر تطلباً في المغرب.",
+      en: "Founded in 2016 based on more than 25 years of expertise, SONOTIC has established itself today as a reference player in the import and distribution of industrial and food pipes, as well as rubber mats, serving the most demanding sectors in Morocco."
     },
     history2: {
       fr: "Adossée à un savoir-faire solide et à une parfaite maîtrise des applications industrielles et agroalimentaires, Sonotic propose des solutions fiables, durables et conformes aux normes de qualité et de sécurité les plus strictes.",
-      ar: 'مدعومة بخبرة قوية وإتقان كامل للتطبيقات الصناعية والزراعية الغذائية، تقدم Sonotic حلولاً موثوقة ودائمة ومتوافقة مع أشد معايير الجودة والسلامة صرامة.',
-      en: 'Backed by solid expertise and perfect mastery of industrial and agri-food applications, Sonotic offers reliable, durable solutions that comply with the strictest quality and safety standards.',
+      ar: "مدعومة بخبرة قوية وإتقان كامل للتطبيقات الصناعية والزراعية الغذائية، تقدم Sonotic حلولاً موثوقة ودائمة ومتوافقة مع أشد معايير الجودة والسلامة صرامة.",
+      en: "Backed by solid expertise and perfect mastery of industrial and agri-food applications, Sonotic offers reliable, durable solutions that comply with the strictest quality and safety standards."
     },
     history3: {
       fr: "La satisfaction de nos clients, construite à travers des partenariats solides et une relation de confiance, constitue le cœur de notre engagement. Nous œuvrons en permanence pour dépasser les attentes, optimiser les coûts et garantir un rapport qualité/prix optimal. Portée par des équipes qualifiées, intègres et engagées, disposant d'une connaissance approfondie du marché et des produits, Sonotic affirme sa volonté d'excellence et de croissance continue, et se positionne comme un partenaire stratégique pour le développement des industries marocaines.",
-      ar: 'رضا عملائنا، المبني على شراكات قوية وعلاقة ثقة، يشكل جوهر التزامنا. نعمل باستمرار لتجاوز التوقعات وتحسين التكاليف وضمان أفضل نسبة جودة/سعر. مدعومة بفرق مؤهلة ونزيهة وملتزمة، تتمتع بمعرفة عميقة بالسوق والمنتجات، تؤكد Sonotic إرادتها في التميز والنمو المستمر، وتضع نفسها كشريك استراتيجي لتطوير الصناعات المغربية.',
-      en: 'Our clients\' satisfaction, built through strong partnerships and a relationship of trust, is at the heart of our commitment. We constantly work to exceed expectations, optimize costs, and guarantee an optimal quality/price ratio. Driven by qualified, honest, and committed teams with in-depth knowledge of the market and products, Sonotic affirms its commitment to excellence and continuous growth, positioning itself as a strategic partner for the development of Moroccan industries.',
+      ar: "رضا عملائنا، المبني على شراكات قوية وعلاقة ثقة، يشكل جوهر التزامنا. نعمل باستمرار لتجاوز التوقعات وتحسين التكاليف وضمان أفضل نسبة جودة/سعر. مدعومة بفرق مؤهلة ونزيهة وملتزمة، تتمتع بمعرفة عميقة بالسوق والمنتجات، تؤكد Sonotic إرادتها في التميز والنمو المستمر، وتضع نفسها كشريك استراتيجي لتطوير الصناعات المغربية.",
+      en: "Our clients' satisfaction, built through strong partnerships and a relationship of trust, is at the heart of our commitment. We constantly work to exceed expectations, optimize costs, and guarantee an optimal quality/price ratio. Driven by qualified, honest, and committed teams with in-depth knowledge of the market and products, Sonotic affirms its commitment to excellence and continuous growth, positioning itself as a strategic partner for the development of Moroccan industries."
     },
     missionTitle: {
-      fr: 'Notre Mission',
-      ar: 'مهمتنا',
-      en: 'Our Mission',
+      fr: "Notre Mission",
+      ar: "مهمتنا",
+      en: "Our Mission"
     },
     mission: {
       fr: "Proposer des solutions fiables, durables et conformes aux normes de qualité et de sécurité les plus strictes pour l'importation et la distribution de tuyaux industriels et alimentaires, ainsi que de tapis en caoutchouc. Nous œuvrons en permanence pour dépasser les attentes de nos clients, optimiser les coûts et garantir un rapport qualité/prix optimal.",
-      ar: 'تقديم حلول موثوقة ودائمة ومتوافقة مع أشد معايير الجودة والسلامة صرامة لاستيراد وتوزيع الأنابيب الصناعية والغذائية، وكذلك أغطية المطاط. نعمل باستمرار لتجاوز توقعات عملائنا وتحسين التكاليف وضمان أفضل نسبة جودة/سعر.',
-      en: 'To offer reliable, durable solutions that comply with the strictest quality and safety standards for the import and distribution of industrial and food pipes, as well as rubber mats. We constantly work to exceed our clients\' expectations, optimize costs, and guarantee an optimal quality/price ratio.',
+      ar: "تقديم حلول موثوقة ودائمة ومتوافقة مع أشد معايير الجودة والسلامة صرامة لاستيراد وتوزيع الأنابيب الصناعية والغذائية، وكذلك أغطية المطاط. نعمل باستمرار لتجاوز توقعات عملائنا وتحسين التكاليف وضمان أفضل نسبة جودة/سعر.",
+      en: "To offer reliable, durable solutions that comply with the strictest quality and safety standards for the import and distribution of industrial and food pipes, as well as rubber mats. We constantly work to exceed our clients' expectations, optimize costs, and guarantee an optimal quality/price ratio."
     },
     visionTitle: {
-      fr: 'Notre Vision',
-      ar: 'رؤيتنا',
-      en: 'Our Vision',
+      fr: "Notre Vision",
+      ar: "رؤيتنا",
+      en: "Our Vision"
     },
     vision: {
       fr: "Se positionner comme un partenaire stratégique pour le développement des industries marocaines, en affirmant notre volonté d'excellence et de croissance continue. Portée par des équipes qualifiées, intègres et engagées, disposant d'une connaissance approfondie du marché et des produits, Sonotic aspire à devenir l'acteur de référence incontournable dans l'importation et la distribution de tuyaux industriels et alimentaires au Maroc.",
-      ar: 'وضع أنفسنا كشريك استراتيجي لتطوير الصناعات المغربية، مع التأكيد على إرادتنا في التميز والنمو المستمر. مدعومة بفرق مؤهلة ونزيهة وملتزمة، تتمتع بمعرفة عميقة بالسوق والمنتجات، تطمح Sonotic إلى أن تصبح الفاعل المرجعي الذي لا غنى عنه في استيراد وتوزيع الأنابيب الصناعية والغذائية في المغرب.',
-      en: 'To position ourselves as a strategic partner for the development of Moroccan industries, affirming our commitment to excellence and continuous growth. Driven by qualified, honest, and committed teams with in-depth knowledge of the market and products, Sonotic aspires to become the essential reference player in the import and distribution of industrial and food pipes in Morocco.',
+      ar: "وضع أنفسنا كشريك استراتيجي لتطوير الصناعات المغربية، مع التأكيد على إرادتنا في التميز والنمو المستمر. مدعومة بفرق مؤهلة ونزيهة وملتزمة، تتمتع بمعرفة عميقة بالسوق والمنتجات، تطمح Sonotic إلى أن تصبح الفاعل المرجعي الذي لا غنى عنه في استيراد وتوزيع الأنابيب الصناعية والغذائية في المغرب.",
+      en: "To position ourselves as a strategic partner for the development of Moroccan industries, affirming our commitment to excellence and continuous growth. Driven by qualified, honest, and committed teams with in-depth knowledge of the market and products, Sonotic aspires to become the essential reference player in the import and distribution of industrial and food pipes in Morocco."
     },
-    valuesTitle: {
-      fr: 'Pourquoi Choisir SONOTIC',
-      ar: 'لماذا تختار SONOTIC',
-      en: 'Why Choose SONOTIC',
+    flowNode: {
+      fr: "Flux",
+      en: "Flow",
+      ar: "التدفق"
     },
-    valuesSubtitle: {
-      fr: 'Des avantages qui font la différence',
-      ar: 'مزايا تحدث الفرق',
-      en: 'Advantages that make the difference',
+    flowLabel: {
+      fr: "D'Italie au Maroc",
+      en: "From Italy to Morocco",
+      ar: "من إيطاليا إلى المغرب"
     },
-    values: {
-      quality: {
-        title: { fr: 'Qualité', ar: 'الجودة', en: 'Quality' },
-        desc: {
-          fr: 'Produits certifiés selon les normes internationales et marocaines',
-          ar: 'منتجات معتمدة وفق المعايير الدولية والمغربية',
-          en: 'Products certified according to international and Moroccan standards',
+    flowTitle: {
+      fr: [
+        "Sélectionnés en Italie,",
+        "livrés dans tout le Maroc."
+      ],
+      en: [
+        "Selected in Italy,",
+        "delivered across Morocco."
+      ],
+      ar: [
+        "مختارة في إيطاليا،",
+        "تُوصَل إلى كل المغرب."
+      ]
+    },
+    selection: {
+      fr: "Sélection",
+      en: "Selection",
+      ar: "الاختيار"
+    },
+    service: {
+      fr: "Service",
+      en: "Service",
+      ar: "الخدمة"
+    },
+    values: [
+      [
+        {
+          fr: "Qualité",
+          en: "Quality",
+          ar: "الجودة"
         },
-      },
-      reliability: {
-        title: { fr: 'Fiabilité', ar: 'الموثوقية', en: 'Reliability' },
-        desc: {
-          fr: "25 ans d'expérience au service de nos clients",
-          ar: '25 عاماً من الخبرة في خدمة عملائنا',
-          en: '25 years of experience serving our clients',
+        {
+          fr: "Produits conformes aux normes internationales et marocaines ISO 9001.",
+          en: "Products compliant with international and Moroccan ISO 9001 standards.",
+          ar: "منتجات مطابقة للمعايير الدولية والمغربية ISO 9001."
+        }
+      ],
+      [
+        {
+          fr: "Fiabilité",
+          en: "Reliability",
+          ar: "الموثوقية"
         },
-      },
-      innovation: {
-        title: { fr: 'Innovation', ar: 'الابتكار', en: 'Innovation' },
-        desc: {
-          fr: 'Solutions modernes pour infrastructures durables',
-          ar: 'حلول حديثة للبنية التحتية المستدامة',
-          en: 'Modern solutions for sustainable infrastructure',
+        {
+          fr: "Des solutions performantes pour l'eau, l'irrigation et l'industrie.",
+          en: "High-performance solutions for water, irrigation and industry.",
+          ar: "حلول عالية الأداء للماء والسقي والصناعة."
+        }
+      ],
+      [
+        {
+          fr: "Durabilité",
+          en: "Durability",
+          ar: "الديمومة"
         },
-      },
-      service: {
-        title: { fr: 'Service', ar: 'الخدمة', en: 'Service' },
-        desc: {
-          fr: "Accompagnement personnalisé de A à Z",
-          ar: 'مرافقة مخصصة من الألف إلى الياء',
-          en: 'Personalized support from A to Z',
+        {
+          fr: "Des solutions durables pour l'infrastructure moderne.",
+          en: "Durable solutions for modern infrastructure.",
+          ar: "حلول متينة للبنيات التحتية الحديثة."
+        }
+      ]
+    ],
+    whyNode: {
+      fr: "Engagements",
+      en: "Commitments",
+      ar: "التزاماتنا"
+    },
+    whyLabel: {
+      fr: "Pourquoi choisir SONOTIC",
+      en: "Why choose SONOTIC",
+      ar: "لماذا سونوتيك"
+    },
+    whyTitle: {
+      fr: [
+        "Des avantages qui",
+        "font la différence."
+      ],
+      en: [
+        "Advantages that",
+        "make the difference."
+      ],
+      ar: [
+        "مزايا",
+        "تصنع الفرق."
+      ]
+    },
+    why: [
+      [
+        {
+          fr: "Qualité Certifiée",
+          ar: "جودة معتمدة",
+          en: "Certified Quality"
         },
-      },
-    },
-    expertiseTitle: {
-      fr: 'Expertise Locale, Standards Internationaux',
-      ar: 'خبرة محلية، معايير دولية',
-      en: 'Local Expertise, International Standards',
-    },
-    expertise: {
-      fr: "En tant qu'entreprise marocaine, nous comprenons parfaitement les défis et les besoins spécifiques du marché local. Notre connaissance approfondie du terrain, combinée à notre respect des normes internationales et marocaines, nous permet d'offrir des solutions adaptées et performantes pour tous vos projets d'infrastructure au Maroc.",
-      ar: 'كشركة مغربية، نفهم تماماً التحديات والاحتياجات الخاصة بالسوق المحلي. معرفتنا العميقة بالمجال، إلى جانب احترامنا للمعايير الدولية والمغربية، تسمح لنا بتقديم حلول مناسبة وفعالة لجميع مشاريع البنية التحتية الخاصة بك في المغرب.',
-      en: 'As a Moroccan company, we perfectly understand the challenges and specific needs of the local market. Our deep knowledge of the field, combined with our respect for international and Moroccan standards, allows us to offer suitable and efficient solutions for all your infrastructure projects in Morocco.',
-    },
-  },
-  projects: {
-    title: { fr: 'Nos Projets', ar: 'مشاريعنا', en: 'Our Projects' },
-    subtitle: {
-      fr: 'Applications et réalisations dans différents secteurs',
-      ar: 'التطبيقات والإنجازات في مختلف القطاعات',
-      en: 'Applications and achievements in different sectors',
-    },
-    useCasesTitle: {
-      fr: "Domaines d'Application",
-      ar: 'مجالات التطبيق',
-      en: 'Application Areas',
-    },
-    useCasesSubtitle: {
-      fr: 'Des solutions adaptées à chaque besoin',
-      ar: 'حلول مناسبة لكل احتياج',
-      en: 'Solutions adapted to each need',
-    },
-    water: {
-      title: {
-        fr: 'Approvisionnement en Eau',
-        ar: 'توفير المياه',
-        en: 'Water Supply',
-      },
-      desc: {
-        fr: "Réseaux d'eau potable pour villes et communautés. Solutions durables pour garantir un accès fiable à l'eau.",
-        ar: 'شبكات مياه الشرب للمدن والمجتمعات. حلول مستدامة لضمان وصول موثوق للمياه.',
-        en: 'Drinking water networks for cities and communities. Sustainable solutions to ensure reliable access to water.',
-      },
-    },
-    sanitation: {
-      title: { fr: 'Assainissement', ar: 'الصرف الصحي', en: 'Sanitation' },
-      desc: {
-        fr: "Systèmes d'évacuation et de traitement des eaux usées. Infrastructure moderne pour un environnement sain.",
-        ar: 'أنظمة الصرف ومعالجة مياه الصرف الصحي. بنية تحتية حديثة لبيئة صحية.',
-        en: 'Wastewater evacuation and treatment systems. Modern infrastructure for a healthy environment.',
-      },
-    },
-    industrial: {
-      title: {
-        fr: 'Infrastructure Industrielle',
-        ar: 'البنية التحتية الصناعية',
-        en: 'Industrial Infrastructure',
-      },
-      desc: {
-        fr: 'Tuyaux pour applications industrielles exigeantes. Résistance aux produits chimiques et aux hautes pressions.',
-        ar: 'أنابيب للتطبيقات الصناعية المتطلبة. مقاومة للمواد الكيميائية والضغوط العالية.',
-        en: 'Pipes for demanding industrial applications. Resistance to chemicals and high pressures.',
-      },
-    },
-    agriculture: {
-      title: {
-        fr: 'Irrigation Agricole',
-        ar: 'الري الزراعي',
-        en: 'Agricultural Irrigation',
-      },
-      desc: {
-        fr: "Systèmes d'irrigation efficaces pour l'agriculture moderne. Optimisation de l'utilisation de l'eau.",
-        ar: 'أنظمة ري فعالة للزراعة الحديثة. تحسين استخدام المياه.',
-        en: 'Efficient irrigation systems for modern agriculture. Optimization of water use.',
-      },
-    },
-    galleryTitle: {
-      fr: 'Galerie de Projets',
-      ar: 'معرض المشاريع',
-      en: 'Project Gallery',
-    },
-    gallerySubtitle: {
-      fr: 'Découvrez nos réalisations',
-      ar: 'اكتشف إنجازاتنا',
-      en: 'Discover our achievements',
-    },
-    stats: {
-      projects: {
-        fr: 'Projets Réalisés',
-        ar: 'المشاريع المنفذة',
-        en: 'Completed Projects',
-      },
-      clients: {
-        fr: 'Clients Satisfaits',
-        ar: 'عملاء راضون',
-        en: 'Satisfied Clients',
-      },
-      experience: {
-        fr: "Années d'Expérience",
-        ar: 'سنوات من الخبرة',
-        en: 'Years of Experience',
-      },
-    },
+        {
+          fr: "Produits conformes aux normes internationales et marocaines ISO 9001",
+          ar: "منتجات متوافقة مع المعايير الدولية والمغربية ISO 9001",
+          en: "Products compliant with international and Moroccan ISO 9001 standards"
+        }
+      ],
+      [
+        {
+          fr: "Livraison Rapide",
+          ar: "تسليم سريع",
+          en: "Fast Delivery"
+        },
+        {
+          fr: "Service de livraison efficace dans tout le Maroc",
+          ar: "خدمة توصيل فعالة في جميع أنحاء المغرب",
+          en: "Efficient delivery service throughout Morocco"
+        }
+      ],
+      [
+        {
+          fr: "Support Technique",
+          ar: "الدعم الفني",
+          en: "Technical Support"
+        },
+        {
+          fr: "Équipe d'experts à votre disposition pour vous conseiller",
+          ar: "فريق من الخبراء في خدمتك لتقديم المشورة",
+          en: "Team of experts at your disposal to advise you"
+        }
+      ],
+      [
+        {
+          fr: "Solutions Sur Mesure",
+          ar: "حلول مخصصة",
+          en: "Custom Solutions"
+        },
+        {
+          fr: "Adaptation à vos besoins spécifiques et projets personnalisés",
+          ar: "التكيف مع احتياجاتك الخاصة والمشاريع المخصصة",
+          en: "Adaptation to your specific needs and personalized projects"
+        }
+      ]
+    ]
   },
   contact: {
+    faq: {
+      fr: "Questions fréquentes",
+      en: "Common questions",
+      ar: "أسئلة شائعة"
+    },
+    directions: {
+      fr: "Itinéraire",
+      en: "Directions",
+      ar: "الاتجاهات"
+    },
+    open: {
+      fr: "Ouvert maintenant",
+      en: "Open now",
+      ar: "مفتوح الآن"
+    },
+    closed: {
+      fr: "Fermé actuellement",
+      en: "Closed right now",
+      ar: "مغلق حاليًا"
+    },
+    errName: {
+      fr: "Indiquez votre nom.",
+      en: "Enter your name.",
+      ar: "أدخلوا اسمكم."
+    },
+    errTel: {
+      fr: "Indiquez un numéro de téléphone valide.",
+      en: "Enter a valid phone number.",
+      ar: "أدخلوا رقم هاتف صحيحًا."
+    },
     title: {
-      fr: 'Contactez-nous',
-      ar: 'اتصل بنا',
-      en: 'Contact Us',
+      fr: [
+        "Parlons",
+        "débit."
+      ],
+      en: [
+        "Let’s talk",
+        "flow."
+      ],
+      ar: [
+        "لنتحدّث عن",
+        "التدفّق."
+      ]
     },
-    subtitle: {
-      fr: 'Nous sommes là pour répondre à toutes vos questions',
-      ar: 'نحن هنا للإجابة على جميع أسئلتك',
-      en: 'We are here to answer all your questions',
+    lead: {
+      fr: "Une question ? Écrivez-nous ou appelez-nous.",
+      en: "A question? Write to us or call us.",
+      ar: "لديكم سؤال؟ راسلونا أو اتصلوا بنا."
     },
-    formTitle: {
-      fr: 'Envoyez-nous un message',
-      ar: 'أرسل لنا رسالة',
-      en: 'Send us a message',
+    address: {
+      fr: "Adresse",
+      ar: "العنوان",
+      en: "Address"
     },
-    name: { fr: 'Nom complet', ar: 'الاسم الكامل', en: 'Full name' },
-    email: { fr: 'Email', ar: 'البريد الإلكتروني', en: 'Email' },
-    message: { fr: 'Message', ar: 'الرسالة', en: 'Message' },
-    send: {
-      fr: 'Envoyer le message',
-      ar: 'إرسال الرسالة',
-      en: 'Send message',
+    phone: {
+      fr: "Téléphone",
+      ar: "الهاتف",
+      en: "Phone"
     },
-    sending: {
-      fr: 'Envoi en cours...',
-      ar: 'جاري الإرسال...',
-      en: 'Sending...',
-    },
-    success: {
-      fr: 'Merci pour votre message ! Nous vous répondrons dans les plus brefs délais.',
-      ar: 'شكراً لرسالتك! سنرد عليك في أقرب وقت ممكن.',
-      en: 'Thank you for your message! We will respond as soon as possible.',
-    },
-    contactInfo: {
-      fr: 'Informations de Contact',
-      ar: 'معلومات الاتصال',
-      en: 'Contact Information',
-    },
-    address: { fr: 'Adresse', ar: 'العنوان', en: 'Address' },
-    phone: { fr: 'Téléphone', ar: 'الهاتف', en: 'Phone' },
-    fax: { fr: 'Fax', ar: 'الفاكس', en: 'Fax' },
-    whatsapp: { fr: 'WhatsApp', ar: 'واتساب', en: 'WhatsApp' },
-    emailLabel: { fr: 'Email', ar: 'البريد الإلكتروني', en: 'Email' },
     hours: {
       fr: "Heures d'ouverture",
-      ar: 'ساعات العمل',
-      en: 'Opening Hours',
+      ar: "ساعات العمل",
+      en: "Opening Hours"
     },
-    errors: {
-      nameRequired: {
-        fr: 'Le nom est requis',
-        ar: 'الاسم مطلوب',
-        en: 'Name is required',
+    days: [
+      { fr: "Lundi – vendredi", en: "Monday – Friday", ar: "الاثنين – الجمعة" },
+      { fr: "Samedi", en: "Saturday", ar: "السبت" },
+      { fr: "Dimanche", en: "Sunday", ar: "الأحد" }
+    ],
+    dayClosed: {
+      fr: "Fermé",
+      en: "Closed",
+      ar: "مغلق"
+    },
+    closesAt: {
+      fr: "ferme à",
+      en: "closes at",
+      ar: "يغلق على"
+    },
+    opensAt: {
+      fr: "ouvre à",
+      en: "opens at",
+      ar: "يفتح على"
+    },
+    reach: {
+      fr: "Nous joindre",
+      en: "Reach us",
+      ar: "تواصلوا معنا"
+    },
+    shop: {
+      fr: "Le magasin",
+      en: "The shop",
+      ar: "المتجر"
+    },
+    otherLines: {
+      fr: "Autres lignes",
+      en: "Other lines",
+      ar: "خطوط أخرى"
+    },
+    copy: {
+      fr: "Copier",
+      en: "Copy",
+      ar: "نسخ"
+    },
+    copied: {
+      fr: "Copié",
+      en: "Copied",
+      ar: "تم النسخ"
+    },
+    formTitle: {
+      fr: "Écrivez-nous",
+      en: "Write to us",
+      ar: "راسلونا"
+    },
+    fields: {
+      name: {
+        fr: "Nom",
+        en: "Name",
+        ar: "الاسم"
       },
-      emailRequired: {
-        fr: "L'email est requis",
-        ar: 'البريد الإلكتروني مطلوب',
-        en: 'Email is required',
+      tel: {
+        fr: "Téléphone",
+        en: "Phone",
+        ar: "الهاتف"
       },
-      emailInvalid: {
-        fr: 'Veuillez entrer un email valide',
-        ar: 'يرجى إدخال بريد إلكتروني صحيح',
-        en: 'Please enter a valid email',
-      },
-      messageRequired: {
-        fr: 'Le message est requis',
-        ar: 'الرسالة مطلوبة',
-        en: 'Message is required',
-      },
-      messageMin: {
-        fr: 'Le message doit contenir au moins 10 caractères',
-        ar: 'يجب أن تحتوي الرسالة على 10 أحرف على الأقل',
-        en: 'Message must contain at least 10 characters',
-      },
+      msg: {
+        fr: "Message",
+        en: "Message",
+        ar: "الرسالة"
+      }
     },
-    characters: {
-      fr: 'caractères',
-      ar: 'أحرف',
-      en: 'characters',
+    about: {
+      fr: "Je souhaite des informations sur :",
+      en: "I would like information about:",
+      ar: "أرغب في معلومات حول:"
     },
-  },
-  footer: {
-    description: {
-      fr: 'Spécialiste marocain des tuyaux industriels et alimentaires. Solutions fiables pour l\'infrastructure moderne.',
-      ar: 'متخصص مغربي في الأنابيب الصناعية والغذائية. حلول موثوقة للبنية التحتية الحديثة.',
-      en: 'Moroccan specialist in industrial and food pipes. Reliable solutions for modern infrastructure.',
+    whatsapp: {
+      fr: "Envoyer via WhatsApp",
+      en: "Send via WhatsApp",
+      ar: "إرسال عبر واتساب"
     },
-    quickLinks: {
-      fr: 'Liens Rapides',
-      ar: 'روابط سريعة',
-      en: 'Quick Links',
+    mail: {
+      fr: "Envoyer par email",
+      en: "Send by email",
+      ar: "إرسال عبر البريد"
     },
-    services: {
-      fr: 'Services',
-      ar: 'الخدمات',
-      en: 'Services',
-    },
-    location: {
-      fr: 'Notre Localisation',
-      ar: 'موقعنا',
-      en: 'Our Location',
-    },
-    rights: {
-      fr: 'Tous droits réservés.',
-      ar: 'جميع الحقوق محفوظة.',
-      en: 'All rights reserved.',
-    },
-  },
-  common: {
-    type: { fr: 'Type', ar: 'النوع', en: 'Type' },
-    seeMore: {
-      fr: 'En savoir plus',
-      ar: 'اعرف المزيد',
-      en: 'Learn more',
-    },
-  },
+    errMsg: {
+      fr: "Écrivez votre message.",
+      en: "Write your message.",
+      ar: "اكتبوا رسالتكم."
+    }
+  }
 }
-
-
