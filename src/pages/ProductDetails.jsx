@@ -42,7 +42,7 @@ const ProductDetails = () => {
         <div className="wrap">
           <Crumbs links={[{ to: '/', label: t(nav.home) }, { to: '/products', label: t(nav.products) }]} current={name} />
           <div className="sh" style={{ marginTop: 28 }}>
-            <Port product={product} alt={name} bolts={12} className="rv" eager />
+            <Port product={product} alt={name} className="rv" eager />
             <div>
               <span className="mono" style={{ color: 'var(--sky)' }}>N°{pad(index + 1)} — {t(text.cats[product.cat])}</span>
               <h1 className="serif rv d1">{name}</h1>
