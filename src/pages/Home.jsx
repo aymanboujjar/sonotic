@@ -4,8 +4,8 @@ import { translations } from '../data/translations'
 import { sectors } from '../data/sections'
 import { pad } from '../data/company'
 import products from '../data/products.json'
-import hose from '../assets/hero-hose.webp'
 import Page from '../components/Page'
+import HeroHose from '../components/HeroHose'
 import PipeButton from '../components/PipeButton'
 import ProductRack from '../components/ProductRack'
 import CtaSection from '../components/CtaSection'
@@ -26,10 +26,7 @@ const Home = () => {
     <Page>
       <section className="hero dark">
         <div className="wrap hero-g">
-          <div className="sbox rv">
-            <div className="glow" />
-            <img className="s" src={hose} width="900" height="1153" alt="SONOTIC" data-pipe-start />
-          </div>
+          <HeroHose />
           <div className="htxt">
             <div className="kick rv"><span className="mono" style={{ color: 'var(--sky)' }}>SONOTIC SARLAU</span><span className="mono">{t(home.kicker)}</span></div>
             <h1 className="serif words" key={selectedLanguage}>
