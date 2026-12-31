@@ -63,9 +63,9 @@ export const translations = {
       ar: "جميع الحقوق محفوظة"
     },
     footer: {
-      fr: "Spécialiste marocain des tuyaux industriels et alimentaires. Solutions fiables pour l'infrastructure moderne.",
-      en: "Moroccan specialist in industrial and food-grade hoses. Reliable solutions for modern infrastructure.",
-      ar: "متخصص مغربي في الأنابيب الصناعية والغذائية. حلول موثوقة للبنيات التحتية الحديثة."
+      fr: "Spécialiste marocain des tuyaux industriels. Solutions fiables pour l'infrastructure moderne.",
+      en: "Moroccan specialist in industrial hoses. Reliable solutions for modern infrastructure.",
+      ar: "متخصص مغربي في الأنابيب الصناعية. حلول موثوقة للبنيات التحتية الحديثة."
     },
     navigation: {
       fr: "Navigation",
@@ -122,9 +122,9 @@ export const translations = {
       ]
     },
     lead: {
-      fr: "Spécialiste marocain des tuyaux industriels et alimentaires pour l'infrastructure moderne.",
-      en: "Moroccan specialist in industrial and food-grade hoses for modern infrastructure.",
-      ar: "متخصص مغربي في الأنابيب الصناعية والغذائية للبنيات التحتية الحديثة."
+      fr: "Spécialiste marocain des tuyaux industriels pour l'infrastructure moderne.",
+      en: "Moroccan specialist in industrial hoses for modern infrastructure.",
+      ar: "متخصص مغربي في الأنابيب الصناعية للبنيات التحتية الحديثة."
     },
     experience: {
       fr: "Expérience",
@@ -165,17 +165,17 @@ export const translations = {
       fr: [
         "Depuis plus de 25 ans,",
         "le partenaire de confiance",
-        "pour tous vos besoins en tuyaux industriels et alimentaires au Maroc."
+        "pour tous vos besoins en tuyaux industriels au Maroc."
       ],
       en: [
         "For more than 25 years,",
         "the trusted partner",
-        "for all your industrial and food-grade hose needs in Morocco."
+        "for all your industrial hose needs in Morocco."
       ],
       ar: [
         "منذ أكثر من 25 سنة،",
         "الشريك الموثوق",
-        "لجميع احتياجاتكم من الأنابيب الصناعية والغذائية في المغرب."
+        "لجميع احتياجاتكم من الأنابيب الصناعية في المغرب."
       ]
     },
     years: {
@@ -319,9 +319,9 @@ export const translations = {
       ]
     },
     lead: {
-      fr: "Découvrez notre gamme de tuyaux industriels et alimentaires, raccords et caoutchouc.",
-      en: "Discover our range of industrial and food-grade hoses, fittings and rubber.",
-      ar: "اكتشفوا تشكيلتنا من الأنابيب الصناعية والغذائية والوصلات والمطاط."
+      fr: "Découvrez notre gamme de tuyaux industriels, raccords et caoutchouc.",
+      en: "Discover our range of industrial hoses, fittings and rubber.",
+      ar: "اكتشفوا تشكيلتنا من الأنابيب الصناعية والوصلات والمطاط."
     },
     filters: {
       fr: "Filtres",
@@ -333,11 +333,6 @@ export const translations = {
         fr: "Tous",
         en: "All",
         ar: "الكل"
-      },
-      food: {
-        fr: "Alimentaire",
-        en: "Food-grade",
-        ar: "غذائي"
       },
       ind: {
         fr: "Industrie",
@@ -454,9 +449,9 @@ export const translations = {
       ]
     },
     lead: {
-      fr: "SONOTIC SARLAU, spécialiste marocain des tuyaux industriels et alimentaires, basé à Casablanca.",
-      en: "SONOTIC SARLAU, Moroccan specialist in industrial and food-grade hoses, based in Casablanca.",
-      ar: "سونوتيك SARLAU، متخصص مغربي في الأنابيب الصناعية والغذائية، مقرّه الدار البيضاء."
+      fr: "SONOTIC SARLAU, spécialiste marocain des tuyaux industriels, basé à Casablanca.",
+      en: "SONOTIC SARLAU, Moroccan specialist in industrial hoses, based in Casablanca.",
+      ar: "سونوتيك SARLAU، متخصص مغربي في الأنابيب الصناعية، مقرّه الدار البيضاء."
     },
     big: {
       fr: "Le partenaire de confiance des infrastructures marocaines.",
@@ -469,14 +464,14 @@ export const translations = {
       en: "Our History"
     },
     history1: {
-      fr: "Créée en 2016 sur la base de plus de 25 ans d'expertise, la société SONOTIC s'impose aujourd'hui comme un acteur de référence dans l'importation et la distribution de tuyaux industriels et alimentaires, ainsi que de tapis en caoutchouc, au service des secteurs les plus exigeants au Maroc.",
-      ar: "تأسست في عام 2016 على أساس أكثر من 25 عاماً من الخبرة، تفرض شركة SONOTIC نفسها اليوم كفاعل مرجعي في استيراد وتوزيع الأنابيب الصناعية والغذائية، وكذلك أغطية المطاط، في خدمة القطاعات الأكثر تطلباً في المغرب.",
-      en: "Founded in 2016 based on more than 25 years of expertise, SONOTIC has established itself today as a reference player in the import and distribution of industrial and food pipes, as well as rubber mats, serving the most demanding sectors in Morocco."
+      fr: "Créée en 2016 sur la base de plus de 25 ans d'expertise, la société SONOTIC s'impose aujourd'hui comme un acteur de référence dans l'importation et la distribution de tuyaux industriels, ainsi que de tapis en caoutchouc, au service des secteurs les plus exigeants au Maroc.",
+      ar: "تأسست في عام 2016 على أساس أكثر من 25 عاماً من الخبرة، تفرض شركة SONOTIC نفسها اليوم كفاعل مرجعي في استيراد وتوزيع الأنابيب الصناعية، وكذلك أغطية المطاط، في خدمة القطاعات الأكثر تطلباً في المغرب.",
+      en: "Founded in 2016 based on more than 25 years of expertise, SONOTIC has established itself today as a reference player in the import and distribution of industrial pipes, as well as rubber mats, serving the most demanding sectors in Morocco."
     },
     history2: {
-      fr: "Adossée à un savoir-faire solide et à une parfaite maîtrise des applications industrielles et agroalimentaires, Sonotic propose des solutions fiables, durables et conformes aux normes de qualité et de sécurité les plus strictes.",
-      ar: "مدعومة بخبرة قوية وإتقان كامل للتطبيقات الصناعية والزراعية الغذائية، تقدم Sonotic حلولاً موثوقة ودائمة ومتوافقة مع أشد معايير الجودة والسلامة صرامة.",
-      en: "Backed by solid expertise and perfect mastery of industrial and agri-food applications, Sonotic offers reliable, durable solutions that comply with the strictest quality and safety standards."
+      fr: "Adossée à un savoir-faire solide et à une parfaite maîtrise des applications industrielles, Sonotic propose des solutions fiables, durables et conformes aux normes de qualité et de sécurité les plus strictes.",
+      ar: "مدعومة بخبرة قوية وإتقان كامل للتطبيقات الصناعية، تقدم Sonotic حلولاً موثوقة ودائمة ومتوافقة مع أشد معايير الجودة والسلامة صرامة.",
+      en: "Backed by solid expertise and perfect mastery of industrial applications, Sonotic offers reliable, durable solutions that comply with the strictest quality and safety standards."
     },
     history3: {
       fr: "La satisfaction de nos clients, construite à travers des partenariats solides et une relation de confiance, constitue le cœur de notre engagement. Nous œuvrons en permanence pour dépasser les attentes, optimiser les coûts et garantir un rapport qualité/prix optimal. Portée par des équipes qualifiées, intègres et engagées, disposant d'une connaissance approfondie du marché et des produits, Sonotic affirme sa volonté d'excellence et de croissance continue, et se positionne comme un partenaire stratégique pour le développement des industries marocaines.",
@@ -489,9 +484,9 @@ export const translations = {
       en: "Our Mission"
     },
     mission: {
-      fr: "Proposer des solutions fiables, durables et conformes aux normes de qualité et de sécurité les plus strictes pour l'importation et la distribution de tuyaux industriels et alimentaires, ainsi que de tapis en caoutchouc. Nous œuvrons en permanence pour dépasser les attentes de nos clients, optimiser les coûts et garantir un rapport qualité/prix optimal.",
-      ar: "تقديم حلول موثوقة ودائمة ومتوافقة مع أشد معايير الجودة والسلامة صرامة لاستيراد وتوزيع الأنابيب الصناعية والغذائية، وكذلك أغطية المطاط. نعمل باستمرار لتجاوز توقعات عملائنا وتحسين التكاليف وضمان أفضل نسبة جودة/سعر.",
-      en: "To offer reliable, durable solutions that comply with the strictest quality and safety standards for the import and distribution of industrial and food pipes, as well as rubber mats. We constantly work to exceed our clients' expectations, optimize costs, and guarantee an optimal quality/price ratio."
+      fr: "Proposer des solutions fiables, durables et conformes aux normes de qualité et de sécurité les plus strictes pour l'importation et la distribution de tuyaux industriels, ainsi que de tapis en caoutchouc. Nous œuvrons en permanence pour dépasser les attentes de nos clients, optimiser les coûts et garantir un rapport qualité/prix optimal.",
+      ar: "تقديم حلول موثوقة ودائمة ومتوافقة مع أشد معايير الجودة والسلامة صرامة لاستيراد وتوزيع الأنابيب الصناعية، وكذلك أغطية المطاط. نعمل باستمرار لتجاوز توقعات عملائنا وتحسين التكاليف وضمان أفضل نسبة جودة/سعر.",
+      en: "To offer reliable, durable solutions that comply with the strictest quality and safety standards for the import and distribution of industrial pipes, as well as rubber mats. We constantly work to exceed our clients' expectations, optimize costs, and guarantee an optimal quality/price ratio."
     },
     visionTitle: {
       fr: "Notre Vision",
@@ -499,9 +494,9 @@ export const translations = {
       en: "Our Vision"
     },
     vision: {
-      fr: "Se positionner comme un partenaire stratégique pour le développement des industries marocaines, en affirmant notre volonté d'excellence et de croissance continue. Portée par des équipes qualifiées, intègres et engagées, disposant d'une connaissance approfondie du marché et des produits, Sonotic aspire à devenir l'acteur de référence incontournable dans l'importation et la distribution de tuyaux industriels et alimentaires au Maroc.",
-      ar: "وضع أنفسنا كشريك استراتيجي لتطوير الصناعات المغربية، مع التأكيد على إرادتنا في التميز والنمو المستمر. مدعومة بفرق مؤهلة ونزيهة وملتزمة، تتمتع بمعرفة عميقة بالسوق والمنتجات، تطمح Sonotic إلى أن تصبح الفاعل المرجعي الذي لا غنى عنه في استيراد وتوزيع الأنابيب الصناعية والغذائية في المغرب.",
-      en: "To position ourselves as a strategic partner for the development of Moroccan industries, affirming our commitment to excellence and continuous growth. Driven by qualified, honest, and committed teams with in-depth knowledge of the market and products, Sonotic aspires to become the essential reference player in the import and distribution of industrial and food pipes in Morocco."
+      fr: "Se positionner comme un partenaire stratégique pour le développement des industries marocaines, en affirmant notre volonté d'excellence et de croissance continue. Portée par des équipes qualifiées, intègres et engagées, disposant d'une connaissance approfondie du marché et des produits, Sonotic aspire à devenir l'acteur de référence incontournable dans l'importation et la distribution de tuyaux industriels au Maroc.",
+      ar: "وضع أنفسنا كشريك استراتيجي لتطوير الصناعات المغربية، مع التأكيد على إرادتنا في التميز والنمو المستمر. مدعومة بفرق مؤهلة ونزيهة وملتزمة، تتمتع بمعرفة عميقة بالسوق والمنتجات، تطمح Sonotic إلى أن تصبح الفاعل المرجعي الذي لا غنى عنه في استيراد وتوزيع الأنابيب الصناعية في المغرب.",
+      en: "To position ourselves as a strategic partner for the development of Moroccan industries, affirming our commitment to excellence and continuous growth. Driven by qualified, honest, and committed teams with in-depth knowledge of the market and products, Sonotic aspires to become the essential reference player in the import and distribution of industrial pipes in Morocco."
     },
     flowNode: {
       fr: "Flux",

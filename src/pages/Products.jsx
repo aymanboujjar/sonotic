@@ -13,7 +13,7 @@ import CtaSection from '../components/CtaSection'
 const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[’'`]/g, ' ').replace(/\./g, '').toLowerCase()
 const haystack = (p) => fold([p.name, p.desc].flatMap(Object.values).join(' '))
 
-const filters = ['all', 'food', 'ind', 'acc', 'rub']
+const filters = ['all', 'ind', 'acc', 'rub']
 
 const FilterTabs = ({ value, onChange }) => {
   const { t } = useLanguage()

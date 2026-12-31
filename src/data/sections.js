@@ -11,5 +11,4 @@ export const sectors = [
   { to: '/products', name: { fr: 'Assainissement', en: 'Sanitation', ar: 'التطهير' }, desc: { fr: 'Réseaux d’évacuation des eaux usées.', en: 'Wastewater drainage networks.', ar: 'شبكات تصريف المياه العادمة.' } },
   { to: '/products/tuyau-d-arrosage', name: { fr: 'Irrigation', en: 'Irrigation', ar: 'السقي' }, desc: { fr: 'Des tuyaux adaptés à l’agriculture.', en: 'Hoses suited to agriculture.', ar: 'أنابيب ملائمة للفلاحة.' } },
   { to: '/products?cat=ind', name: { fr: 'Industrie', en: 'Industry', ar: 'الصناعة' }, desc: { fr: 'Air comprimé, fluides techniques, production.', en: 'Compressed air, technical fluids, production.', ar: 'الهواء المضغوط والسوائل التقنية والإنتاج.' } },
-  { to: '/products?cat=food', name: { fr: 'Agroalimentaire', en: 'Food industry', ar: 'الصناعة الغذائية' }, desc: { fr: 'Transfert alimentaire en toute sécurité.', en: 'Safe food-grade transfer.', ar: 'نقل آمن للمواد الغذائية.' } },
 ]

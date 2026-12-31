@@ -18,16 +18,16 @@ export const PATHS = ['/', '/products', '/about', '/contact', ...products.map((p
 
 const meta = {
   '/': {
-    title: { fr: 'Tuyaux industriels et alimentaires à Casablanca', en: 'Industrial and food-grade hoses in Casablanca', ar: 'أنابيب صناعية وغذائية بالدار البيضاء' },
-    desc: { fr: 'SONOTIC importe et distribue tuyaux industriels et alimentaires, raccords, colliers et tapis en caoutchouc. Magasin à Casablanca, livraison dans tout le Maroc.', en: 'SONOTIC imports and distributes industrial and food-grade hoses, couplings, clamps and rubber mats. Shop in Casablanca, delivery across Morocco.', ar: 'سونوتيك: استيراد وتوزيع الأنابيب الصناعية والغذائية والوصلات والأطواق والبسط المطاطية. متجر بالدار البيضاء وتوصيل إلى كل المغرب.' },
+    title: { fr: 'Tuyaux industriels à Casablanca', en: 'Industrial hoses in Casablanca', ar: 'أنابيب صناعية بالدار البيضاء' },
+    desc: { fr: 'SONOTIC importe et distribue tuyaux industriels, raccords, colliers et tapis en caoutchouc. Magasin à Casablanca, livraison dans tout le Maroc.', en: 'SONOTIC imports and distributes industrial hoses, couplings, clamps and rubber mats. Shop in Casablanca, delivery across Morocco.', ar: 'سونوتيك: استيراد وتوزيع الأنابيب الصناعية والوصلات والأطواق والبسط المطاطية. متجر بالدار البيضاء وتوصيل إلى كل المغرب.' },
   },
   '/products': {
     title: { fr: 'Catalogue : tuyaux, raccords et caoutchouc au Maroc', en: 'Catalogue: hoses, couplings and rubber in Morocco', ar: 'الكتالوج: أنابيب ووصلات ومطاط بالمغرب' },
-    desc: { fr: `Les ${products.length} produits SONOTIC : tuyaux air comprimé, alimentaires, d’arrosage et d’aspiration, raccords, colliers de serrage, tapis et mousses en caoutchouc.`, en: `The ${products.length} SONOTIC products: compressed air, food-grade, garden and suction hoses, couplings, hose clamps, rubber mats and foam.`, ar: `منتجات سونوتيك وعددها ${products.length}: أنابيب الهواء المضغوط والغذائية والري والشفط، ووصلات وأطواق شدّ وبسط ورغوة مطاطية.` },
+    desc: { fr: `Les ${products.length} produits SONOTIC : tuyaux air comprimé, d’arrosage et d’aspiration, raccords, colliers de serrage, tapis et mousses en caoutchouc.`, en: `The ${products.length} SONOTIC products: compressed air, garden and suction hoses, couplings, hose clamps, rubber mats and foam.`, ar: `منتجات سونوتيك وعددها ${products.length}: أنابيب الهواء المضغوط والري والشفط، ووصلات وأطواق شدّ وبسط ورغوة مطاطية.` },
   },
   '/about': {
     title: { fr: 'L’entreprise : 25 ans d’expertise du tuyau', en: 'The company: 25 years of hose expertise', ar: 'الشركة: 25 سنة من الخبرة في الأنابيب' },
-    desc: { fr: 'Créée en 2016 sur plus de 25 ans d’expertise, SONOTIC SARLAU importe et distribue tuyaux industriels et alimentaires et tapis en caoutchouc au Maroc.', en: 'Founded in 2016 on more than 25 years of expertise, SONOTIC SARLAU imports and distributes industrial and food-grade hoses and rubber mats in Morocco.', ar: 'تأسست سونوتيك SARLAU سنة 2016 بخبرة تفوق 25 سنة، وهي متخصصة في استيراد وتوزيع الأنابيب الصناعية والغذائية والبسط المطاطية بالمغرب.' },
+    desc: { fr: 'Créée en 2016 sur plus de 25 ans d’expertise, SONOTIC SARLAU importe et distribue tuyaux industriels et tapis en caoutchouc au Maroc.', en: 'Founded in 2016 on more than 25 years of expertise, SONOTIC SARLAU imports and distributes industrial hoses and rubber mats in Morocco.', ar: 'تأسست سونوتيك SARLAU سنة 2016 بخبرة تفوق 25 سنة، وهي متخصصة في استيراد وتوزيع الأنابيب الصناعية والبسط المطاطية بالمغرب.' },
   },
   '/contact': {
     title: { fr: 'Contact, adresse et horaires à Casablanca', en: 'Contact, address and opening hours in Casablanca', ar: 'الاتصال والعنوان وساعات العمل بالدار البيضاء' },
@@ -64,7 +64,7 @@ const store = {
   openingHoursSpecification: OPENING.flatMap(({ days, hours }) => hours.map(([opens, closes]) => (
     { '@type': 'OpeningHoursSpecification', dayOfWeek: days.map((d) => DAYS[d]), opens: clock(opens), closes: clock(closes) }
   ))),
-  knowsAbout: ['Tuyaux industriels', 'Tuyaux alimentaires', 'Tuyaux air comprimé', 'Tuyaux d’aspiration', 'Raccords', 'Colliers de serrage', 'Tapis en caoutchouc'],
+  knowsAbout: ['Tuyaux industriels', 'Tuyaux air comprimé', 'Tuyaux d’aspiration', 'Raccords', 'Colliers de serrage', 'Tapis en caoutchouc'],
 }
 
 export const pageSeo = (path, lang) => {

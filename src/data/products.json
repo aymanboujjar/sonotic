@@ -1,7 +1,7 @@
 [
   {
     "id": "tuyau-cristal",
-    "cat": "food",
+    "cat": "ind",
     "image": "/assets/tuyau air cristal.jpg",
     "name": {
       "fr": "Tuyau Cristal",
@@ -9,24 +9,24 @@
       "ar": "أنبوب كريستال"
     },
     "desc": {
-      "fr": "Tuyau PVC transparent pour le transfert alimentaire. Sa transparence permet de contrôler l’écoulement d’un coup d’œil.",
-      "en": "Clear PVC hose for food-grade transfer. Its transparency lets you check the flow at a glance.",
-      "ar": "أنبوب PVC شفاف لنقل المواد الغذائية، تتيح شفافيته مراقبة التدفق بنظرة واحدة."
+      "fr": "Tuyau PVC transparent pour le transfert de liquides. Sa transparence permet de contrôler l’écoulement d’un coup d’œil.",
+      "en": "Clear PVC hose for transferring liquids. Its transparency lets you check the flow at a glance.",
+      "ar": "أنبوب PVC شفاف لنقل السوائل، تتيح شفافيته مراقبة التدفق بنظرة واحدة."
     }
   },
   {
     "id": "tuyau-cristaltex",
-    "cat": "food",
-    "image": "/assets/tuyau air cristal alimentaire.jpg",
+    "cat": "ind",
+    "image": "/assets/tuyau cristaltex.jpg",
     "name": {
       "fr": "Tuyau Cristaltex",
       "en": "Cristaltex hose",
       "ar": "أنبوب كريستالتكس"
     },
     "desc": {
-      "fr": "Tuyau alimentaire transparent renforcé par une tresse, pour une meilleure tenue à la pression.",
-      "en": "Clear food-grade hose reinforced with a braid for better pressure resistance.",
-      "ar": "أنبوب غذائي شفاف مقوّى بشبكة مضفورة لمقاومة أفضل للضغط."
+      "fr": "Tuyau transparent renforcé par une tresse, pour une meilleure tenue à la pression.",
+      "en": "Clear hose reinforced with a braid for better pressure resistance.",
+      "ar": "أنبوب شفاف مقوّى بشبكة مضفورة لمقاومة أفضل للضغط."
     },
     "cover": true
   },
@@ -170,7 +170,7 @@
   {
     "id": "tuyau-ventilation-polyurethane",
     "cat": "ind",
-    "image": "/assets/Tuyau PVC alimentaire longueur 10 m.jpg",
+    "image": "/assets/tuyau ventilation polyurethane.jpg",
     "name": {
       "fr": "Tuyau de ventilation en polyuréthane",
       "en": "Polyurethane ventilation hose",

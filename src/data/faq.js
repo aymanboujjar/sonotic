@@ -11,10 +11,10 @@ export const faq = [
   },
   {
     q: { fr: 'Quels produits vend SONOTIC ?', en: 'What products does SONOTIC sell?', ar: 'ما هي المنتجات التي تبيعها سونوتيك؟' },
-    a: { fr: 'Des tuyaux industriels et alimentaires (air comprimé, aspiration, arrosage, oxygène et acétylène, PVC transparent), des raccords, des colliers de serrage, et des tapis et mousses en caoutchouc.', en: 'Industrial and food-grade hoses (compressed air, suction, watering, oxygen and acetylene, clear PVC), couplings, hose clamps, and rubber mats and foam.', ar: 'أنابيب صناعية وغذائية (الهواء المضغوط، الشفط، الري، الأكسجين والأسيتيلين، PVC الشفاف)، ووصلات، وأطواق شدّ، وبسط ورغوة مطاطية.' },
+    a: { fr: 'Des tuyaux industriels (air comprimé, aspiration, arrosage, oxygène et acétylène, PVC transparent), des raccords, des colliers de serrage, et des tapis et mousses en caoutchouc.', en: 'Industrial hoses (compressed air, suction, watering, oxygen and acetylene, clear PVC), couplings, hose clamps, and rubber mats and foam.', ar: 'أنابيب صناعية (الهواء المضغوط، الشفط، الري، الأكسجين والأسيتيلين، PVC الشفاف)، ووصلات، وأطواق شدّ، وبسط ورغوة مطاطية.' },
   },
   {
-    q: { fr: 'Quel tuyau choisir pour un usage alimentaire ?', en: 'Which hose should I choose for food use?', ar: 'أي أنبوب أختار للاستعمال الغذائي؟' },
+    q: { fr: 'Quelle est la différence entre le Tuyau Cristal et le Tuyau Cristaltex ?', en: 'What is the difference between the Cristal and Cristaltex hoses?', ar: 'ما الفرق بين أنبوب كريستال وأنبوب كريستالتكس؟' },
     a: { fr: 'Le Tuyau Cristal, en PVC transparent, permet de voir l’écoulement. Le Tuyau Cristaltex est renforcé par une tresse et tient mieux à la pression.', en: 'The Cristal hose, in clear PVC, lets you see the flow. The Cristaltex hose is braid-reinforced and holds pressure better.', ar: 'أنبوب كريستال من PVC الشفاف يتيح رؤية التدفق، أما أنبوب كريستالتكس فمقوّى بضفيرة ويتحمل الضغط بشكل أفضل.' },
   },
   {
