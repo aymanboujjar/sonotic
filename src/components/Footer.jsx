@@ -42,6 +42,7 @@ const Footer = () => {
           <div>
             <h4 className="mono">{t(nav.contact)}</h4>
             <a href="tel:+212522244993">05 22 24 49 93</a>
+            <a href="tel:+212662823351">06 62 82 33 51</a>
             <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="ltr">WhatsApp 06 61 74 83 78</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <span className="mono" style={{ display: 'block', marginTop: 14 }}>Casablanca <Clock /></span>

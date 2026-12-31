@@ -58,6 +58,7 @@ const Contact = () => {
           </div>
           <div className="lines rv">
             <span className="mono">{t(contact.otherLines)}</span>
+            <a href="tel:+212662823351">06 62 82 33 51</a>
             <a href="tel:+212522246623">05 22 24 66 23</a>
             <a href="tel:+212522246620">05 22 24 66 20</a>
             <span>Fax <b dir="ltr">05 22 24 49 94</b></span>
