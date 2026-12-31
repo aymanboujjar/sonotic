@@ -3,9 +3,12 @@ import ReactDOM from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import App from './App.jsx'
 import { LanguageProvider } from './contexts/LanguageContext'
+import { startAnalytics } from './analytics'
 import { basename, languageOf } from './data/seo'
 import './index.css'
 import './styles/network.css'
+
+startAnalytics()
 
 const language = languageOf(window.location.pathname)
 

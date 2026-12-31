@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
+import { trackContact } from '../analytics'
 import { useLanguage } from '../contexts/LanguageContext'
 import { translations } from '../data/translations'
 import { EMAIL, whatsappUrl } from '../data/company'
@@ -33,11 +34,15 @@ const ContactForm = () => {
 
   const sendWhatsApp = () => {
     const text = message()
-    if (text) window.open(whatsappUrl(text), '_blank', 'noopener')
+    if (!text) return
+    trackContact('whatsapp')
+    window.open(whatsappUrl(text), '_blank', 'noopener')
   }
   const sendMail = () => {
     const text = message()
-    if (text) window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('Message depuis sonotic.ma')}&body=${encodeURIComponent(text)}`
+    if (!text) return
+    trackContact('email')
+    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('Message depuis sonotic.ma')}&body=${encodeURIComponent(text)}`
   }
 
   const field = (name, { area, ...props } = {}) => {
