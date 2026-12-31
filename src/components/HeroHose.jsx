@@ -5,7 +5,6 @@ import { HEIGHT, WIDTH, createHose, textureCoordinates } from './hosePhysics'
 import picture from '../assets/hero-hose.webp'
 
 const MARGIN = 420 // room around the picture for the stretched hose; matches `.sbox canvas` in network.css
-const SWAY = 0.5
 
 const VERTEX = `#version 300 es
 in vec2 position; in vec2 texture_; out vec2 uv;
@@ -62,7 +61,7 @@ const createRenderer = (canvas, image) => {
   }
 }
 
-// The S-shaped hose: it sways under the pointer, and can be pulled longer or pushed shorter; it springs back.
+// The S-shaped hose: still until it is grabbed, then it can be pulled longer or pushed shorter, and springs back.
 const HeroHose = () => {
   const { selectedLanguage, t } = useLanguage()
   const boxRef = useRef(null)
@@ -80,8 +79,6 @@ const HeroHose = () => {
     let render
     let frame = 0
     let last = 0
-    let sway = 0
-    let hovered = false
     let pulling = false
 
     const position = (event) => {
@@ -91,9 +88,8 @@ const HeroHose = () => {
     const draw = (now) => {
       const elapsed = Math.min(Math.max(now - last, 0), 40)
       last = now
-      sway += ((hovered && !pulling ? SWAY : 0) - sway) * (1 - Math.exp(-elapsed / 260))
-      hose.step(elapsed, sway)
-      const resting = !hovered && !pulling && sway < 0.01 && hose.isStill()
+      hose.step(elapsed)
+      const resting = !pulling && hose.isStill()
       if (!resting) render(hose)
       canvas.style.visibility = resting ? '' : 'visible'
       image.style.opacity = resting ? '' : 0
@@ -106,8 +102,6 @@ const HeroHose = () => {
       last = performance.now()
       frame = requestAnimationFrame(draw)
     }
-    const enter = () => { hovered = true; start() }
-    const leave = () => { hovered = false }
     const down = (event) => {
       const point = event.button === 0 ? hose.pick(...position(event)) : null
       if (point === null) return
@@ -124,7 +118,7 @@ const HeroHose = () => {
     }
     const up = () => { pulling = false; hose.release(); box.style.cursor = '' }
 
-    const listeners = { pointerenter: enter, pointerleave: leave, pointerdown: down, pointermove: move, pointerup: up, pointercancel: up }
+    const listeners = { pointerdown: down, pointermove: move, pointerup: up, pointercancel: up }
     Object.entries(listeners).forEach(([type, listener]) => box.addEventListener(type, listener))
     return () => {
       Object.entries(listeners).forEach(([type, listener]) => box.removeEventListener(type, listener))

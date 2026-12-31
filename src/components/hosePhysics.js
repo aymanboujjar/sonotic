@@ -59,18 +59,15 @@ export const createHose = (fixedTop) => {
   const last = COUNT - COUPLING - 1
   const fixed = fixedTop ? first : last
   let grabbed = null
-  let time = 0
 
   const curve = (a, i, k) => (i > first ? a[(i - 1) * 2 + k] - a[i * 2 + k] : 0) + (i < last ? a[(i + 1) * 2 + k] - a[i * 2 + k] : 0)
 
-  const substep = (sway) => {
-    time += 1 / 480
+  const substep = () => {
     for (let i = first; i <= last; i++) for (let k = 0; k < 2; k++) bend[i * 2 + k] = curve(u, i, k)
     for (let i = first; i <= last; i++) {
       for (let k = 0; k < 2; k++) {
         const j = i * 2 + k
-        const push = k ? 0 : sway * Math.sin(i * 0.24 - time * 5)
-        v[j] = (v[j] + TENSION * bend[j] - STIFFNESS * curve(bend, i, k) - RETURN * u[j] + push) * DAMPING
+        v[j] = (v[j] + TENSION * bend[j] - STIFFNESS * curve(bend, i, k) - RETURN * u[j]) * DAMPING
       }
     }
     for (let i = first; i <= last; i++) {
@@ -102,8 +99,8 @@ export const createHose = (fixedTop) => {
       grabbed.pull = [dx * limit, dy * limit]
     },
     release() { grabbed = null },
-    step(elapsed, sway) {
-      for (let n = Math.round(elapsed * 0.48); n > 0; n--) substep(sway)
+    step(elapsed) {
+      for (let n = Math.round(elapsed * 0.48); n > 0; n--) substep()
       for (let i = 0; i < COUPLING; i++) {
         for (let k = 0; k < 2; k++) {
           u[i * 2 + k] = u[first * 2 + k]
