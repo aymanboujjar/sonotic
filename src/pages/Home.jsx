@@ -1,14 +1,13 @@
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../contexts/LanguageContext'
 import { translations } from '../data/translations'
-import { materials, sectors } from '../data/sections'
+import { sectors } from '../data/sections'
 import { pad } from '../data/company'
 import products from '../data/products.json'
 import hose from '../assets/hero-hose.webp'
 import Page from '../components/Page'
 import PipeButton from '../components/PipeButton'
 import ProductRack from '../components/ProductRack'
-import CrossSection from '../components/CrossSection'
 import CtaSection from '../components/CtaSection'
 
 const ValveWheel = () => (
@@ -21,7 +20,6 @@ const Home = () => {
   const { t, selectedLanguage } = useLanguage()
   const { home, common } = translations
   const [before, highlight, after] = t(home.statement)
-  const [materialsPlain, materialsAccent] = t(home.materialsTitle)
   const [sectorsPlain, sectorsAccent] = t(home.sectorsTitle)
 
   return (
@@ -60,7 +58,6 @@ const Home = () => {
           <div className="counters rv d2">
             <div><span className="mono">{t(home.years)}</span><b dir="ltr">25+</b></div>
             <div><span className="mono">{t(home.inCatalogue)}</span><b>{pad(products.length)}</b></div>
-            <div><span className="mono">{t(home.materials)}</span><b>{pad(materials.length)}</b></div>
             <div><span className="mono">{t(home.sectorsServed)}</span><b>{pad(sectors.length)}</b></div>
           </div>
         </div>
@@ -72,32 +69,10 @@ const Home = () => {
       </section>
 
       <section className="light sp">
-        <span className="node" data-node data-label={`03 — ${t(home.materials)}`} style={{ top: 56 }} />
-        <div className="wrap">
-          <div className="mat-h">
-            <div>
-              <span className="mono rv">— {t(home.materialsLabel)}</span>
-              <h2 className="serif rv d1" style={{ marginTop: 12 }}>{materialsPlain} <span className="navy">{materialsAccent}</span></h2>
-            </div>
-            <p className="rv d2" style={{ margin: 0, color: 'var(--text)' }}>{t(home.materialsText)}</p>
-          </div>
-          <div className="xs">
-            {materials.map((m, i) => (
-              <div className="xc" key={m.wall}>
-                <CrossSection wall={m.wall} />
-                <div className="t"><b>{t(m.name)}</b><span className="mono">{pad(i + 1)}</span></div>
-                <p>{t(m.desc)}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="dark sp">
-        <span className="node" data-node data-label={`04 — ${t(home.sectors)}`} style={{ top: 56 }} />
+        <span className="node" data-node data-label={`03 — ${t(home.sectors)}`} style={{ top: 56 }} />
         <div className="wrap">
           <span className="mono rv">— {t(home.sectors)}</span>
-          <h2 className="serif rv d1" style={{ fontSize: 'clamp(32px,3.2vw,48px)', marginTop: 12 }}>{sectorsPlain} <span className="sky">{sectorsAccent}</span></h2>
+          <h2 className="serif rv d1" style={{ fontSize: 'clamp(32px,3.2vw,48px)', marginTop: 12 }}>{sectorsPlain} <span className="navy">{sectorsAccent}</span></h2>
           <div className="vlist">
             {sectors.map((s, i) => (
               <Link className="vrow rv" to={s.to} key={s.name.en}><span className="mono">{pad(i + 1)}</span><h3>{t(s.name)}</h3><p>{t(s.desc)}</p><ValveWheel /></Link>

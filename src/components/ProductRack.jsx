@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useLanguage } from '../contexts/LanguageContext'
 import { translations } from '../data/translations'
 import { pad } from '../data/company'
-import Port from './Port'
+import ProductPhoto from './ProductPhoto'
 import PipeButton from './PipeButton'
 
 // Horizontal product strip: scroll, buttons, or mouse drag.
@@ -83,7 +83,7 @@ const ProductRack = ({ products }) => {
       <div className="rack" ref={rackRef} onScroll={updateBar} onPointerDown={grab} onClickCapture={cancelClickAfterDrag}>
         {products.map((p, i) => (
           <Link key={p.id} className="it" to={`/products/${p.id}`} draggable="false">
-            <Port product={p} />
+            <ProductPhoto product={p} />
             <div className="meta">
               <div><span className="mono">{t(text.cats[p.cat])}</span><h3>{t(p.name)}</h3></div>
               <span className="no">{pad(i + 1)}</span>

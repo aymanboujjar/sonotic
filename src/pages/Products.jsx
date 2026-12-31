@@ -6,7 +6,7 @@ import { pad } from '../data/company'
 import products from '../data/products.json'
 import Page from '../components/Page'
 import PageHeader from '../components/PageHeader'
-import Port from '../components/Port'
+import ProductPhoto from '../components/ProductPhoto'
 import CtaSection from '../components/CtaSection'
 
 // Ignores case, accents, Arabic hamza/shadda, apostrophe style and dots (S.B.R = sbr).
@@ -46,9 +46,9 @@ const FilterTabs = ({ value, onChange }) => {
   )
 }
 
-const Card = ({ to, port, label, name }) => (
+const Card = ({ to, photo, label, name }) => (
   <Link to={to} className="rv">
-    {port}
+    {photo}
     <div className="meta">
       <div><span className="mono">{label}</span><h3>{name}</h3></div>
       <span className="go"><span className="ar" aria-hidden="true">→</span></span>
@@ -92,7 +92,7 @@ const Products = () => {
           {!visible.length && <p className="none" role="status">{t(text.none)}</p>}
           <div className="pgrid">
             {visible.map((p) => (
-              <Card key={p.id} to={`/products/${p.id}`} port={<Port product={p} />}
+              <Card key={p.id} to={`/products/${p.id}`} photo={<ProductPhoto product={p} />}
                 label={`N°${pad(products.indexOf(p) + 1)} · ${t(text.cats[p.cat])}`} name={t(p.name)} />
             ))}
           </div>

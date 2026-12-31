@@ -6,7 +6,7 @@ import products from '../data/products.json'
 import Page from '../components/Page'
 import { Crumbs } from '../components/PageHeader'
 import PipeButton from '../components/PipeButton'
-import Port from '../components/Port'
+import ProductPhoto from '../components/ProductPhoto'
 
 const TAG_TILT = [-2, 1.5, -1, 2, -1.5]
 
@@ -15,7 +15,7 @@ const Neighbour = ({ product, next }) => {
   const { common } = translations
   return (
     <Link className={`nbr${next ? ' next' : ''}`} to={`/products/${product.id}`}>
-      <Port product={product} />
+      <ProductPhoto product={product} />
       <div><span className="mono">{t(next ? common.next : common.prev)}</span><b>{t(product.name)}</b></div>
     </Link>
   )
@@ -42,7 +42,7 @@ const ProductDetails = () => {
         <div className="wrap">
           <Crumbs links={[{ to: '/', label: t(nav.home) }, { to: '/products', label: t(nav.products) }]} current={name} />
           <div className="sh" style={{ marginTop: 28 }}>
-            <Port product={product} alt={name} className="rv" eager />
+            <ProductPhoto product={product} alt={name} className="rv" eager />
             <div>
               <span className="mono" style={{ color: 'var(--sky)' }}>N°{pad(index + 1)} — {t(text.cats[product.cat])}</span>
               <h1 className="serif rv d1">{name}</h1>
@@ -70,7 +70,7 @@ const ProductDetails = () => {
                 <Link className="wl" to={`/products?cat=${product.cat}`}>{t(text.seeRange)} <span className="ar" aria-hidden="true">→</span></Link>
               </div>
               <div className="fam-g">
-                {related.map((p) => <Link key={p.id} to={`/products/${p.id}`} className="rv"><Port product={p} /><b>{t(p.name)}</b></Link>)}
+                {related.map((p) => <Link key={p.id} to={`/products/${p.id}`} className="rv"><ProductPhoto product={p} /><b>{t(p.name)}</b></Link>)}
               </div>
             </div>
           )}

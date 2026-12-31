@@ -178,11 +178,6 @@ export const translations = {
       en: "Years of expertise",
       ar: "سنوات الخبرة"
     },
-    materials: {
-      fr: "Matériaux",
-      en: "Materials",
-      ar: "المواد"
-    },
     sectors: {
       fr: "Secteurs",
       en: "Sectors",
@@ -207,30 +202,6 @@ export const translations = {
       fr: "Glissez",
       en: "Drag",
       ar: "اسحبوا"
-    },
-    materialsLabel: {
-      fr: "Expertise matériaux",
-      en: "Material expertise",
-      ar: "خبرة في المواد"
-    },
-    materialsTitle: {
-      fr: [
-        "Le bon matériau,",
-        "pour chaque usage."
-      ],
-      en: [
-        "The right material,",
-        "for every use."
-      ],
-      ar: [
-        "المادة المناسبة",
-        "لكل استعمال."
-      ]
-    },
-    materialsText: {
-      fr: "Coupes transversales comparées : l'épaisseur de paroi illustre le caractère de chaque matériau.",
-      en: "Compared cross-sections: wall thickness illustrates the character of each material.",
-      ar: "مقاطع عرضية للمقارنة: سُمك الجدار يوضّح طبيعة كل مادة."
     },
     sectorsTitle: {
       fr: [
