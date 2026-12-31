@@ -2,7 +2,7 @@
   {
     "id": "tuyau-cristal",
     "cat": "ind",
-    "image": "/assets/tuyau air cristal.jpg",
+    "image": "/assets/products/tuyau-cristal.webp",
     "name": {
       "fr": "Tuyau Cristal",
       "en": "Cristal hose",
@@ -12,12 +12,39 @@
       "fr": "Tuyau PVC transparent pour le transfert de liquides. Sa transparence permet de contrôler l’écoulement d’un coup d’œil.",
       "en": "Clear PVC hose for transferring liquids. Its transparency lets you check the flow at a glance.",
       "ar": "أنبوب PVC شفاف لنقل السوائل، تتيح شفافيته مراقبة التدفق بنظرة واحدة."
+    },
+    "alt": {
+      "fr": "Rouleau de tuyau PVC cristal transparent",
+      "en": "Coil of clear PVC Cristal hose",
+      "ar": "لفة أنبوب PVC كريستال شفاف"
+    },
+    "uses": {
+      "fr": [
+        "Transfert d’eau et de liquides",
+        "Vidange et siphonnage",
+        "Niveaux et circuits à surveiller à l’œil"
+      ],
+      "en": [
+        "Transferring water and liquids",
+        "Draining and siphoning",
+        "Levels and circuits to watch at a glance"
+      ],
+      "ar": [
+        "نقل الماء والسوائل",
+        "التفريغ والسحب",
+        "مراقبة المستوى والدوائر بالعين"
+      ]
+    },
+    "tip": {
+      "fr": "Pour une ligne sous pression, prenez plutôt le Cristaltex, renforcé par une tresse.",
+      "en": "For a pressurised line, choose Cristaltex instead: it is braid-reinforced.",
+      "ar": "للخطوط تحت الضغط، اختاروا كريستالتكس المقوّى بضفيرة."
     }
   },
   {
     "id": "tuyau-cristaltex",
     "cat": "ind",
-    "image": "/assets/tuyau cristaltex.jpg",
+    "image": "/assets/products/tuyau-cristaltex.webp",
     "name": {
       "fr": "Tuyau Cristaltex",
       "en": "Cristaltex hose",
@@ -28,12 +55,39 @@
       "en": "Clear hose reinforced with a braid for better pressure resistance.",
       "ar": "أنبوب شفاف مقوّى بشبكة مضفورة لمقاومة أفضل للضغط."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Tuyaux PVC transparents renforcés par une tresse textile",
+      "en": "Clear PVC hoses reinforced with a textile braid",
+      "ar": "أنابيب PVC شفافة مقواة بضفيرة نسيجية"
+    },
+    "uses": {
+      "fr": [
+        "Eau et liquides sous pression",
+        "Lignes d’air en atelier",
+        "Raccordement de pompes et de machines"
+      ],
+      "en": [
+        "Water and liquids under pressure",
+        "Workshop air lines",
+        "Connecting pumps and machines"
+      ],
+      "ar": [
+        "الماء والسوائل تحت الضغط",
+        "خطوط الهواء في الورشات",
+        "توصيل المضخات والآلات"
+      ]
+    },
+    "tip": {
+      "fr": "Donnez-nous la pression de service et le diamètre intérieur : ce sont eux qui fixent le modèle.",
+      "en": "Tell us the working pressure and inner diameter: they decide which model you need.",
+      "ar": "أخبرونا بضغط التشغيل والقطر الداخلي، فهما يحددان النوع المناسب."
+    }
   },
   {
     "id": "tuyau-air-comprime",
     "cat": "ind",
-    "image": "/assets/tuyau air comprimé.jpg",
+    "image": "/assets/products/tuyau-air-comprime.webp",
     "name": {
       "fr": "Tuyau air comprimé",
       "en": "Compressed air hose",
@@ -43,12 +97,39 @@
       "fr": "Tuyau conçu pour les réseaux d’air comprimé, en atelier comme sur site industriel.",
       "en": "Hose designed for compressed-air networks, in workshops and on industrial sites.",
       "ar": "أنبوب مصمّم لشبكات الهواء المضغوط في الورشات والمواقع الصناعية."
+    },
+    "alt": {
+      "fr": "Rouleau de tuyau air comprimé noir à lignes bleues",
+      "en": "Coil of black compressed air hose with blue stripes",
+      "ar": "لفة أنبوب هواء مضغوط أسود بخطوط زرقاء"
+    },
+    "uses": {
+      "fr": [
+        "Compresseurs et réseaux d’atelier",
+        "Outils pneumatiques",
+        "Soufflage et gonflage"
+      ],
+      "en": [
+        "Compressors and workshop networks",
+        "Pneumatic tools",
+        "Blowing and inflating"
+      ],
+      "ar": [
+        "الضواغط وشبكات الورشات",
+        "الأدوات الهوائية",
+        "النفخ والتنظيف بالهواء"
+      ]
+    },
+    "tip": {
+      "fr": "Vérifiez la pression maximale du compresseur et le diamètre des raccords avant de choisir.",
+      "en": "Check the compressor’s maximum pressure and the fitting diameter before you choose.",
+      "ar": "تحققوا من الضغط الأقصى للضاغط وقطر الوصلات قبل الاختيار."
     }
   },
   {
     "id": "collier-de-serrage-inox",
     "cat": "acc",
-    "image": "/assets/collier de serrage inox.jpg",
+    "image": "/assets/products/collier-de-serrage-inox.webp",
     "name": {
       "fr": "Collier de serrage inox",
       "en": "Stainless hose clamp",
@@ -58,12 +139,39 @@
       "fr": "Collier de serrage en acier inoxydable pour fixer durablement tuyaux et raccords.",
       "en": "Stainless steel clamp to secure hoses and fittings for the long term.",
       "ar": "طوق شدّ من الفولاذ المقاوم للصدأ لتثبيت الأنابيب والوصلات بشكل دائم."
+    },
+    "alt": {
+      "fr": "Collier de serrage inox à tourillon avec vis",
+      "en": "Stainless steel bolt hose clamp",
+      "ar": "طوق شدّ من الفولاذ المقاوم للصدأ ببرغي"
+    },
+    "uses": {
+      "fr": [
+        "Fixation d’un tuyau sur son raccord",
+        "Tuyaux d’aspiration et de refoulement",
+        "Milieux humides"
+      ],
+      "en": [
+        "Fixing a hose to its fitting",
+        "Suction and discharge hoses",
+        "Damp environments"
+      ],
+      "ar": [
+        "تثبيت الأنبوب على وصلته",
+        "أنابيب الشفط والدفع",
+        "الأماكن الرطبة"
+      ]
+    },
+    "tip": {
+      "fr": "Mesurez le diamètre extérieur du tuyau une fois monté sur le raccord, pas à vide.",
+      "en": "Measure the outer diameter with the hose already on its fitting, not empty.",
+      "ar": "قيسوا القطر الخارجي للأنبوب بعد تركيبه على الوصلة، وليس قبله."
     }
   },
   {
     "id": "tuyau-metalflex",
     "cat": "ind",
-    "image": "/assets/Tuyau métallique alimentation convoyeur 30 m.jpg",
+    "image": "/assets/products/tuyau-metalflex.webp",
     "name": {
       "fr": "Tuyau Métalflex",
       "en": "Métalflex hose",
@@ -74,12 +182,39 @@
       "en": "Clear hose reinforced with a metal spiral: it keeps its shape while staying flexible.",
       "ar": "أنبوب شفاف مقوّى بلولب معدني، يحافظ على شكله مع بقائه مرنًا."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Tuyau PVC transparent à spirale métallique",
+      "en": "Clear PVC hose with a metal spiral",
+      "ar": "أنبوب PVC شفاف بلولب معدني"
+    },
+    "uses": {
+      "fr": [
+        "Aspiration et refoulement de liquides",
+        "Transfert avec contrôle visuel",
+        "Pompes et cuves"
+      ],
+      "en": [
+        "Suction and discharge of liquids",
+        "Transfer with visual checks",
+        "Pumps and tanks"
+      ],
+      "ar": [
+        "شفط السوائل ودفعها",
+        "النقل مع مراقبة بصرية",
+        "المضخات والخزانات"
+      ]
+    },
+    "tip": {
+      "fr": "La spirale empêche l’écrasement en aspiration : préférez-le à un tuyau transparent simple.",
+      "en": "The spiral stops the hose collapsing under suction: prefer it to a plain clear hose.",
+      "ar": "يمنع اللولب انطباق الأنبوب عند الشفط، لذلك يُفضَّل على الأنبوب الشفاف العادي."
+    }
   },
   {
     "id": "raccord-symetrique",
     "cat": "acc",
-    "image": "/assets/Raccord synthétique.webp",
+    "image": "/assets/products/raccord-symetrique.webp",
     "name": {
       "fr": "Raccord symétrique",
       "en": "Symmetrical coupling",
@@ -89,12 +224,39 @@
       "fr": "Raccord métallique à griffes pour assembler et démonter rapidement vos tuyaux.",
       "en": "Metal claw coupling to connect and disconnect hoses quickly.",
       "ar": "وصلة معدنية بمخالب لتركيب الأنابيب وفكّها بسرعة."
+    },
+    "alt": {
+      "fr": "Raccord symétrique métallique à griffes, sortie cannelée",
+      "en": "Metal symmetrical claw coupling with ribbed tail",
+      "ar": "وصلة معدنية متماثلة بمخالب وطرف محزز"
+    },
+    "uses": {
+      "fr": [
+        "Assemblage rapide de deux tuyaux",
+        "Pompage et transfert d’eau",
+        "Chantiers et irrigation"
+      ],
+      "en": [
+        "Joining two hoses quickly",
+        "Pumping and water transfer",
+        "Building sites and irrigation"
+      ],
+      "ar": [
+        "ربط أنبوبين بسرعة",
+        "ضخ الماء ونقله",
+        "الأوراش والسقي"
+      ]
+    },
+    "tip": {
+      "fr": "Les deux moitiés doivent avoir le même écartement de griffes : apportez l’ancien raccord ou sa photo.",
+      "en": "Both halves need the same claw spacing: bring the old coupling or a photo of it.",
+      "ar": "يجب أن تكون المسافة بين المخالب متطابقة في النصفين: أحضروا الوصلة القديمة أو صورتها."
     }
   },
   {
     "id": "tuyau-spiral",
     "cat": "ind",
-    "image": "/assets/Tuyau spiral (gorge).jpg",
+    "image": "/assets/products/tuyau-spiral.webp",
     "name": {
       "fr": "Tuyau spiral",
       "en": "Spiral hose",
@@ -105,12 +267,39 @@
       "en": "Flexible hose with a rigid spiral, for suction and transfer applications.",
       "ar": "أنبوب مرن بلولب صلب لتطبيقات الشفط والنقل."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Tuyau d’aspiration spiralé jaune",
+      "en": "Yellow spiral suction hose",
+      "ar": "أنبوب شفط لولبي أصفر"
+    },
+    "uses": {
+      "fr": [
+        "Aspiration d’eau par motopompe",
+        "Transfert de liquides",
+        "Agriculture et chantiers"
+      ],
+      "en": [
+        "Drawing water with a motor pump",
+        "Transferring liquids",
+        "Farming and building sites"
+      ],
+      "ar": [
+        "شفط الماء بالمضخة",
+        "نقل السوائل",
+        "الفلاحة والأوراش"
+      ]
+    },
+    "tip": {
+      "fr": "En aspiration, gardez le même diamètre que l’entrée de la pompe.",
+      "en": "For suction, keep the same diameter as the pump inlet.",
+      "ar": "عند الشفط، حافظوا على قطر مطابق لمدخل المضخة."
+    }
   },
   {
     "id": "tuyau-oxygene-acetylene",
     "cat": "ind",
-    "image": "/assets/Rouge et bleu – tuyau oxygène - acétylène - rouge.webp",
+    "image": "/assets/products/tuyau-oxygene-acetylene.webp",
     "name": {
       "fr": "Tuyau oxygène / acétylène",
       "en": "Oxygen / acetylene hose",
@@ -120,12 +309,39 @@
       "fr": "Tuyaux rouge et bleu pour distinguer clairement les gaz des postes oxyacétyléniques.",
       "en": "Red and blue hoses that clearly tell the gases apart on oxy-acetylene equipment.",
       "ar": "أنابيب حمراء وزرقاء للتمييز بوضوح بين غازات معدات اللحام بالأكسجين والأسيتيلين."
+    },
+    "alt": {
+      "fr": "Rouleaux de tuyaux oxygène et acétylène, bleu et rouge",
+      "en": "Coils of red and blue oxygen and acetylene hose",
+      "ar": "لفتان من أنابيب الأكسجين والأسيتيلين باللونين الأزرق والأحمر"
+    },
+    "uses": {
+      "fr": [
+        "Postes oxyacétyléniques",
+        "Soudage et brasage",
+        "Oxycoupage"
+      ],
+      "en": [
+        "Oxy-acetylene sets",
+        "Welding and brazing",
+        "Flame cutting"
+      ],
+      "ar": [
+        "معدات اللحام بالأكسجين والأسيتيلين",
+        "اللحام بالنحاس",
+        "القطع باللهب"
+      ]
+    },
+    "tip": {
+      "fr": "Bleu pour l’oxygène, rouge pour l’acétylène : ne les intervertissez jamais.",
+      "en": "Blue is for oxygen, red for acetylene: never swap them.",
+      "ar": "الأزرق للأكسجين والأحمر للأسيتيلين: لا تبدّلوا بينهما أبدًا."
     }
   },
   {
     "id": "tapis-caoutchouc-strie",
     "cat": "rub",
-    "image": "/assets/Tapis caoutchouc strié (largeur 180 cm, longueur 10 cm).webp",
+    "image": "/assets/products/tapis-caoutchouc-strie.webp",
     "name": {
       "fr": "Tapis caoutchouc strié",
       "en": "Ribbed rubber mat",
@@ -135,12 +351,39 @@
       "fr": "Tapis en caoutchouc à surface striée, livré en rouleau, pour la protection des sols.",
       "en": "Ribbed rubber matting supplied in rolls to protect floors.",
       "ar": "بساط مطاطي بسطح مخطط على شكل لفائف لحماية الأرضيات."
+    },
+    "alt": {
+      "fr": "Rouleaux de tapis caoutchouc noir strié",
+      "en": "Rolls of black ribbed rubber matting",
+      "ar": "لفائف بساط مطاطي أسود مخطط"
+    },
+    "uses": {
+      "fr": [
+        "Couloirs et entrées",
+        "Ateliers et établis",
+        "Protection des sols"
+      ],
+      "en": [
+        "Corridors and entrances",
+        "Workshops and benches",
+        "Floor protection"
+      ],
+      "ar": [
+        "الممرات والمداخل",
+        "الورشات وطاولات العمل",
+        "حماية الأرضيات"
+      ]
+    },
+    "tip": {
+      "fr": "Les stries se posent dans le sens du nettoyage, pour évacuer l’eau et la poussière.",
+      "en": "Lay the ribs in the direction you clean, so water and dust run off.",
+      "ar": "ضعوا الخطوط في اتجاه التنظيف لتصريف الماء والغبار."
     }
   },
   {
     "id": "tuyau-d-arrosage",
     "cat": "ind",
-    "image": "/assets/Tuyau d'arrosage longueur 50 m.webp",
+    "image": "/assets/products/tuyau-d-arrosage.webp",
     "name": {
       "fr": "Tuyau d’arrosage",
       "en": "Garden hose",
@@ -150,12 +393,39 @@
       "fr": "Tuyau souple renforcé par une tresse, pour l’arrosage et le nettoyage.",
       "en": "Flexible braided hose for watering and cleaning.",
       "ar": "أنبوب مرن مقوّى بشبكة مضفورة للري والتنظيف."
+    },
+    "alt": {
+      "fr": "Tuyau d’arrosage jaune renforcé par une tresse",
+      "en": "Yellow braided garden hose",
+      "ar": "أنبوب ري أصفر مقوّى بضفيرة"
+    },
+    "uses": {
+      "fr": [
+        "Jardins et espaces verts",
+        "Lavage de cours et de véhicules",
+        "Petite irrigation"
+      ],
+      "en": [
+        "Gardens and green spaces",
+        "Washing yards and vehicles",
+        "Light irrigation"
+      ],
+      "ar": [
+        "الحدائق والمساحات الخضراء",
+        "غسل الساحات والمركبات",
+        "السقي الخفيف"
+      ]
+    },
+    "tip": {
+      "fr": "Plus la longueur est grande, plus le diamètre compte pour garder du débit.",
+      "en": "The longer the hose, the more diameter matters to keep a good flow.",
+      "ar": "كلما زاد الطول زادت أهمية القطر للحفاظ على التدفق."
     }
   },
   {
     "id": "tuyau-pompier-plat",
     "cat": "ind",
-    "image": "/assets/tuyau-pompier-plat.jpg",
+    "image": "/assets/products/tuyau-pompier-plat.webp",
     "name": {
       "fr": "Tuyau pompier plat",
       "en": "Lay-flat fire hose",
@@ -165,12 +435,39 @@
       "fr": "Tuyau plat qui s’enroule facilement et prend peu de place au rangement.",
       "en": "Lay-flat hose that rolls up easily and takes little storage space.",
       "ar": "أنبوب مسطح سهل اللف ولا يشغل حيزًا كبيرًا عند التخزين."
+    },
+    "alt": {
+      "fr": "Tuyau plat bleu enroulé",
+      "en": "Rolled blue lay-flat hose",
+      "ar": "أنبوب مسطح أزرق ملفوف"
+    },
+    "uses": {
+      "fr": [
+        "Refoulement d’eau",
+        "Vidange et pompage",
+        "Irrigation agricole"
+      ],
+      "en": [
+        "Water discharge",
+        "Draining and pumping",
+        "Farm irrigation"
+      ],
+      "ar": [
+        "دفع الماء",
+        "التفريغ والضخ",
+        "السقي الفلاحي"
+      ]
+    },
+    "tip": {
+      "fr": "Un tuyau plat sert au refoulement uniquement : en aspiration, il s’écrase.",
+      "en": "Lay-flat hose is for discharge only: it collapses under suction.",
+      "ar": "الأنبوب المسطح مخصص للدفع فقط، لأنه ينطبق عند الشفط."
     }
   },
   {
     "id": "tuyau-ventilation-polyurethane",
     "cat": "ind",
-    "image": "/assets/tuyau ventilation polyurethane.jpg",
+    "image": "/assets/products/tuyau-ventilation-polyurethane.webp",
     "name": {
       "fr": "Tuyau de ventilation en polyuréthane",
       "en": "Polyurethane ventilation hose",
@@ -181,12 +478,39 @@
       "en": "Flexible spiral polyurethane duct for ventilation and air extraction.",
       "ar": "أنبوب مرن من البولي يوريثان بلولب للتهوية وسحب الهواء."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Gaine souple transparente en polyuréthane à spirale",
+      "en": "Clear flexible polyurethane duct with spiral",
+      "ar": "أنبوب مرن شفاف من البولي يوريثان بلولب"
+    },
+    "uses": {
+      "fr": [
+        "Extraction d’air et de fumées légères",
+        "Aspiration de poussières et copeaux",
+        "Ventilation de machines"
+      ],
+      "en": [
+        "Extracting air and light fumes",
+        "Collecting dust and chips",
+        "Machine ventilation"
+      ],
+      "ar": [
+        "سحب الهواء والأبخرة الخفيفة",
+        "شفط الغبار والنشارة",
+        "تهوية الآلات"
+      ]
+    },
+    "tip": {
+      "fr": "Le polyuréthane résiste bien à l’abrasion : utile pour les copeaux et poussières.",
+      "en": "Polyurethane resists abrasion well: useful for chips and dust.",
+      "ar": "يقاوم البولي يوريثان الاحتكاك جيدًا، وهو مفيد للنشارة والغبار."
+    }
   },
   {
     "id": "durite-caoutchouc-epdm",
     "cat": "rub",
-    "image": "/assets/Tuyau radiateur en caoutchouc.png",
+    "image": "/assets/products/durite-caoutchouc-epdm.webp",
     "name": {
       "fr": "Durite caoutchouc en EPDM",
       "en": "EPDM rubber hose",
@@ -197,12 +521,39 @@
       "en": "EPDM rubber hose for fluid and cooling circuits.",
       "ar": "خرطوم من مطاط EPDM لدوائر السوائل والتبريد."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Durite noire en caoutchouc EPDM",
+      "en": "Black EPDM rubber hose",
+      "ar": "خرطوم أسود من مطاط EPDM"
+    },
+    "uses": {
+      "fr": [
+        "Circuits de refroidissement",
+        "Eau chaude et froide",
+        "Raccordement de radiateurs"
+      ],
+      "en": [
+        "Cooling circuits",
+        "Hot and cold water",
+        "Radiator connections"
+      ],
+      "ar": [
+        "دوائر التبريد",
+        "الماء الساخن والبارد",
+        "توصيل المشعات"
+      ]
+    },
+    "tip": {
+      "fr": "L’EPDM convient à l’eau et au liquide de refroidissement, pas aux huiles ni aux carburants.",
+      "en": "EPDM suits water and coolant, not oils or fuels.",
+      "ar": "يناسب EPDM الماء وسائل التبريد، ولا يناسب الزيوت والوقود."
+    }
   },
   {
     "id": "tapis-caoutchouc-sbr",
     "cat": "rub",
-    "image": "/assets/Spiral.jpg",
+    "image": "/assets/products/tapis-caoutchouc-sbr.webp",
     "name": {
       "fr": "Tapis caoutchouc simple S.B.R",
       "en": "Plain S.B.R rubber mat",
@@ -213,12 +564,39 @@
       "en": "Smooth SBR rubber matting in rolls for workshops and technical rooms.",
       "ar": "بساط أملس من مطاط SBR على شكل لفائف للورشات والمرافق التقنية."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Rouleau de feuille de caoutchouc SBR noir lisse",
+      "en": "Roll of smooth black SBR rubber sheet",
+      "ar": "لفة مطاط SBR أسود أملس"
+    },
+    "uses": {
+      "fr": [
+        "Ateliers et locaux techniques",
+        "Découpe de joints et cales",
+        "Protection de surfaces"
+      ],
+      "en": [
+        "Workshops and technical rooms",
+        "Cutting gaskets and pads",
+        "Protecting surfaces"
+      ],
+      "ar": [
+        "الورشات والمرافق التقنية",
+        "قص الحشيات والقطع",
+        "حماية الأسطح"
+      ]
+    },
+    "tip": {
+      "fr": "Le SBR résiste à l’usure, mais évitez le contact prolongé avec les huiles.",
+      "en": "SBR resists wear, but avoid long contact with oils.",
+      "ar": "يقاوم SBR التآكل، لكن تجنبوا ملامسته الطويلة للزيوت."
+    }
   },
   {
     "id": "tuyau-orange-winner",
     "cat": "ind",
-    "image": "/assets/tuyaux orange winner.jpeg",
+    "image": "/assets/products/tuyau-orange-winner.webp",
     "name": {
       "fr": "Tuyau orange Winner",
       "en": "Winner orange hose",
@@ -228,12 +606,39 @@
       "fr": "Tuyau d’arrosage orange anti-torsion, renforcé par une tresse.",
       "en": "Orange anti-twist watering hose, reinforced with a braid.",
       "ar": "أنبوب ري برتقالي مضاد للالتواء ومقوّى بشبكة مضفورة."
+    },
+    "alt": {
+      "fr": "Tuyau d’arrosage orange Winner anti-torsion",
+      "en": "Winner orange anti-twist garden hose",
+      "ar": "أنبوب ري برتقالي وينر مضاد للالتواء"
+    },
+    "uses": {
+      "fr": [
+        "Jardins et espaces verts",
+        "Arrosage professionnel",
+        "Nettoyage"
+      ],
+      "en": [
+        "Gardens and green spaces",
+        "Professional watering",
+        "Cleaning"
+      ],
+      "ar": [
+        "الحدائق والمساحات الخضراء",
+        "الري المهني",
+        "التنظيف"
+      ]
+    },
+    "tip": {
+      "fr": "L’anti-torsion évite les plis : pratique si vous déplacez souvent le tuyau.",
+      "en": "The anti-twist build avoids kinks: handy if you move the hose often.",
+      "ar": "خاصية مقاومة الالتواء تمنع الانثناء، وهي عملية عند تحريك الأنبوب كثيرًا."
     }
   },
   {
     "id": "tapis-pastilles-noir",
     "cat": "rub",
-    "image": "/assets/tapis en caoutchouc à pastilles.png",
+    "image": "/assets/products/tapis-pastilles-noir.webp",
     "name": {
       "fr": "Tapis en caoutchouc à pastilles (noir)",
       "en": "Studded rubber mat (black)",
@@ -244,12 +649,39 @@
       "en": "Black rubber mat with a studded surface for walkways.",
       "ar": "بساط مطاطي أسود بسطح ذي أقراص بارزة لمناطق المرور."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Tapis caoutchouc noir à pastilles rondes",
+      "en": "Black rubber mat with round studs",
+      "ar": "بساط مطاطي أسود بأقراص دائرية"
+    },
+    "uses": {
+      "fr": [
+        "Zones de passage",
+        "Escaliers et halls",
+        "Salles de sport et véhicules"
+      ],
+      "en": [
+        "Walkways",
+        "Stairs and lobbies",
+        "Gyms and vehicles"
+      ],
+      "ar": [
+        "مناطق المرور",
+        "السلالم والبهو",
+        "القاعات الرياضية والمركبات"
+      ]
+    },
+    "tip": {
+      "fr": "Le relief pastillé améliore l’adhérence et reste simple à balayer.",
+      "en": "The studded surface improves grip and is still easy to sweep.",
+      "ar": "تحسّن الأقراص البارزة الثبات، ويبقى تنظيف البساط سهلًا."
+    }
   },
   {
     "id": "tapis-pastilles-gris",
     "cat": "rub",
-    "image": "/assets/tapis en caoutchouc gris.jpeg",
+    "image": "/assets/products/tapis-pastilles-gris.webp",
     "name": {
       "fr": "Tapis en caoutchouc à pastilles (gris)",
       "en": "Studded rubber mat (grey)",
@@ -260,12 +692,39 @@
       "en": "Grey rubber mat with a studded surface for walkways.",
       "ar": "بساط مطاطي رمادي بسطح ذي أقراص بارزة لمناطق المرور."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Tapis caoutchouc gris à pastilles rondes",
+      "en": "Grey rubber mat with round studs",
+      "ar": "بساط مطاطي رمادي بأقراص دائرية"
+    },
+    "uses": {
+      "fr": [
+        "Halls et bureaux",
+        "Couloirs clairs",
+        "Zones de passage"
+      ],
+      "en": [
+        "Lobbies and offices",
+        "Bright corridors",
+        "Walkways"
+      ],
+      "ar": [
+        "البهو والمكاتب",
+        "الممرات المضيئة",
+        "مناطق المرور"
+      ]
+    },
+    "tip": {
+      "fr": "Le gris marque moins la poussière que le noir dans les lieux clairs.",
+      "en": "Grey shows less dust than black in bright places.",
+      "ar": "يُظهر الرمادي الغبار أقل من الأسود في الأماكن المضيئة."
+    }
   },
   {
     "id": "collier-de-serrage-a-griffe",
     "cat": "acc",
-    "image": "/assets/collier de serrage.jpg",
+    "image": "/assets/products/collier-de-serrage-a-griffe.webp",
     "name": {
       "fr": "Collier de serrage à griffe",
       "en": "Claw hose clamp",
@@ -275,12 +734,39 @@
       "fr": "Collier en deux parties à serrage par boulons, pour maintenir fermement le tuyau sur son raccord.",
       "en": "Two-part bolted clamp that holds the hose firmly on its fitting.",
       "ar": "طوق من جزأين يُشد بالبراغي لتثبيت الأنبوب بإحكام على الوصلة."
+    },
+    "alt": {
+      "fr": "Collier de serrage en deux parties avec griffes et boulons",
+      "en": "Two-part claw hose clamp with bolts",
+      "ar": "طوق شدّ من جزأين بمخالب وبراغٍ"
+    },
+    "uses": {
+      "fr": [
+        "Tuyaux de gros diamètre",
+        "Air comprimé et eau",
+        "Raccords à collerette"
+      ],
+      "en": [
+        "Large-diameter hoses",
+        "Compressed air and water",
+        "Collared fittings"
+      ],
+      "ar": [
+        "الأنابيب ذات القطر الكبير",
+        "الهواء المضغوط والماء",
+        "الوصلات ذات الحافة"
+      ]
+    },
+    "tip": {
+      "fr": "Serrez les deux boulons à tour de rôle pour répartir l’effort.",
+      "en": "Tighten both bolts in turn to spread the load.",
+      "ar": "شدّوا البرغيين بالتناوب لتوزيع القوة."
     }
   },
   {
     "id": "mousse-caoutchouc-adhesive",
     "cat": "rub",
-    "image": "/assets/ruban adhésif en mousse de caoutchouc.jpg",
+    "image": "/assets/products/mousse-caoutchouc-adhesive.webp",
     "name": {
       "fr": "Mousse caoutchouc adhésive",
       "en": "Adhesive rubber foam",
@@ -290,12 +776,39 @@
       "fr": "Bande de mousse caoutchouc avec face adhésive, pour l’étanchéité et le calfeutrage.",
       "en": "Rubber foam strip with an adhesive side for sealing and draught-proofing.",
       "ar": "شريط رغوة مطاطية بوجه لاصق للعزل وسد الفراغات."
+    },
+    "alt": {
+      "fr": "Rouleaux de mousse caoutchouc noire adhésive",
+      "en": "Rolls of black adhesive rubber foam",
+      "ar": "لفائف رغوة مطاطية سوداء لاصقة"
+    },
+    "uses": {
+      "fr": [
+        "Joints de portes et de coffrets",
+        "Calfeutrage",
+        "Anti-vibration léger"
+      ],
+      "en": [
+        "Door and cabinet seals",
+        "Draught-proofing",
+        "Light vibration damping"
+      ],
+      "ar": [
+        "حشيات الأبواب والخزائن",
+        "سد الفراغات",
+        "تخفيف الاهتزاز"
+      ]
+    },
+    "tip": {
+      "fr": "Nettoyez et séchez le support avant de coller : c’est ce qui fait tenir la bande.",
+      "en": "Clean and dry the surface before sticking: that is what makes the strip hold.",
+      "ar": "نظفوا السطح وجففوه قبل اللصق، فهذا ما يضمن ثبات الشريط."
     }
   },
   {
     "id": "mousse-caoutchouc-non-adhesive",
     "cat": "rub",
-    "image": "/assets/rouleau de feuille de mousse de caoutchouc EPDMnéoprène.jpg",
+    "image": "/assets/products/mousse-caoutchouc-non-adhesive.webp",
     "name": {
       "fr": "Mousse caoutchouc non adhésive",
       "en": "Non-adhesive rubber foam",
@@ -305,12 +818,39 @@
       "fr": "Bande de mousse caoutchouc sans adhésif, à découper selon le besoin.",
       "en": "Rubber foam strip without adhesive, to cut as needed.",
       "ar": "شريط رغوة مطاطية بدون لاصق يُقطع حسب الحاجة."
+    },
+    "alt": {
+      "fr": "Rouleau de bande de mousse caoutchouc noire",
+      "en": "Roll of black rubber foam strip",
+      "ar": "لفة شريط رغوة مطاطية سوداء"
+    },
+    "uses": {
+      "fr": [
+        "Joints comprimés",
+        "Calage et protection",
+        "Découpe sur mesure"
+      ],
+      "en": [
+        "Compressed seals",
+        "Packing and protection",
+        "Cutting to size"
+      ],
+      "ar": [
+        "الحشيات المضغوطة",
+        "التثبيت والحماية",
+        "القص حسب المقاس"
+      ]
+    },
+    "tip": {
+      "fr": "Choisissez une bande un peu plus épaisse que l’espace à remplir, pour qu’elle se comprime.",
+      "en": "Pick a strip slightly thicker than the gap, so that it compresses.",
+      "ar": "اختاروا شريطًا أسمك قليلًا من الفراغ حتى ينضغط."
     }
   },
   {
     "id": "tuyau-aspiration-renforce",
     "cat": "ind",
-    "image": "/assets/tuyau d'aspiration universel renforcé.webp",
+    "image": "/assets/products/tuyau-aspiration-renforce.webp",
     "name": {
       "fr": "Tuyau d’aspiration universel renforcé",
       "en": "Reinforced universal suction hose",
@@ -321,12 +861,39 @@
       "en": "Corrugated, reinforced suction hose, flexible and easy to handle.",
       "ar": "أنبوب شفط مضلّع ومقوّى، مرن وسهل الاستعمال."
     },
-    "cover": true
+    "cover": true,
+    "alt": {
+      "fr": "Tuyau d’aspiration annelé gris",
+      "en": "Grey corrugated suction hose",
+      "ar": "أنبوب شفط رمادي مضلّع"
+    },
+    "uses": {
+      "fr": [
+        "Aspiration d’eau et de poussières",
+        "Pompes et aspirateurs",
+        "Vidange"
+      ],
+      "en": [
+        "Drawing up water and dust",
+        "Pumps and vacuum units",
+        "Draining"
+      ],
+      "ar": [
+        "شفط الماء والغبار",
+        "المضخات وآلات الشفط",
+        "التفريغ"
+      ]
+    },
+    "tip": {
+      "fr": "Évitez les coudes serrés : ils réduisent le débit d’aspiration.",
+      "en": "Avoid tight bends: they reduce suction flow.",
+      "ar": "تجنبوا الانحناءات الحادة لأنها تقلل تدفق الشفط."
+    }
   },
   {
     "id": "bouchon-raccord",
     "cat": "acc",
-    "image": "/assets/Bouchon_raccord.webp",
+    "image": "/assets/products/bouchon-raccord.webp",
     "name": {
       "fr": "Bouchon raccord",
       "en": "Coupling cap",
@@ -336,12 +903,39 @@
       "fr": "Bouchon métallique avec chaînette pour fermer et protéger un raccord.",
       "en": "Metal cap with chain to close and protect a coupling.",
       "ar": "سدادة معدنية بسلسلة لإغلاق الوصلة وحمايتها."
+    },
+    "alt": {
+      "fr": "Bouchon de raccord métallique avec chaînette",
+      "en": "Metal coupling cap with chain",
+      "ar": "سدادة وصلة معدنية بسلسلة"
+    },
+    "uses": {
+      "fr": [
+        "Fermeture d’une ligne au repos",
+        "Protection contre la saleté",
+        "Citernes et bouches d’eau"
+      ],
+      "en": [
+        "Closing an idle line",
+        "Keeping dirt out",
+        "Tanks and water outlets"
+      ],
+      "ar": [
+        "إغلاق خط غير مستعمل",
+        "الحماية من الأوساخ",
+        "الصهاريج ومخارج الماء"
+      ]
+    },
+    "tip": {
+      "fr": "Il doit avoir le même écartement de griffes que votre raccord.",
+      "en": "It must have the same claw spacing as your coupling.",
+      "ar": "يجب أن تطابق المسافة بين مخالبها مخالب وصلتكم."
     }
   },
   {
     "id": "raccord-viltage",
     "cat": "acc",
-    "image": "/assets/raccord_viltage.jpg",
+    "image": "/assets/products/raccord-viltage.webp",
     "name": {
       "fr": "Raccord viltage",
       "en": "Viltage coupling",
@@ -351,12 +945,39 @@
       "fr": "Raccord métallique fileté à griffes, pour relier un tuyau à une installation.",
       "en": "Threaded metal claw coupling to connect a hose to an installation.",
       "ar": "وصلة معدنية ملولبة بمخالب لربط الأنبوب بالتجهيزات."
+    },
+    "alt": {
+      "fr": "Raccord métallique à griffes avec filetage mâle",
+      "en": "Metal claw coupling with male thread",
+      "ar": "وصلة معدنية بمخالب وسن لولبي خارجي"
+    },
+    "uses": {
+      "fr": [
+        "Raccordement à une pompe",
+        "Citernes et tuyauterie filetée",
+        "Départ de ligne"
+      ],
+      "en": [
+        "Connecting to a pump",
+        "Tanks and threaded pipework",
+        "Start of a line"
+      ],
+      "ar": [
+        "التوصيل بالمضخة",
+        "الصهاريج والأنابيب الملولبة",
+        "بداية الخط"
+      ]
+    },
+    "tip": {
+      "fr": "Relevez le diamètre et le type du filetage avant de commander.",
+      "en": "Note the thread’s diameter and type before ordering.",
+      "ar": "حددوا قطر السن اللولبي ونوعه قبل الطلب."
     }
   },
   {
     "id": "bravo",
     "cat": "ind",
-    "image": "/assets/bravo.jpeg",
+    "image": "/assets/products/bravo.webp",
     "name": {
       "fr": "Bravo",
       "en": "Bravo",
@@ -366,6 +987,11 @@
       "fr": "Tuyau orange renforcé par une tresse. Contactez-nous pour connaître ses usages.",
       "en": "Orange hose reinforced with a braid. Contact us to learn about its uses.",
       "ar": "أنبوب برتقالي مقوّى بشبكة مضفورة. اتصلوا بنا لمعرفة استعمالاته."
+    },
+    "alt": {
+      "fr": "Tuyau orange Bravo renforcé par une tresse",
+      "en": "Orange Bravo hose reinforced with a braid",
+      "ar": "أنبوب برافو برتقالي مقوّى بضفيرة"
     }
   }
 ]

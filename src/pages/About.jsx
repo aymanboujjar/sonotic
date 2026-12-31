@@ -26,7 +26,7 @@ const About = () => {
             <div className="rv d1"><p>{t(about.history1)}</p><p>{t(about.history2)}</p><p>{t(about.history3)}</p></div>
           </div>
           <figure className="shop rv">
-            <img src="/assets/home.jpeg" width="1600" height="900" alt={t(about.photo)} loading="lazy" />
+            <img src="/assets/magasin-sonotic-casablanca.jpg" width="1600" height="900" alt={t(about.photo)} loading="lazy" />
             <figcaption className="mono">{t(about.visit)}</figcaption>
           </figure>
           <div className="mv">

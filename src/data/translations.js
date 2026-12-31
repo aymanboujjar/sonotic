@@ -94,10 +94,20 @@ export const translations = {
       en: "Products in catalogue",
       ar: "منتجات في الكتالوج"
     },
+    trade: {
+      fr: "Tuyaux industriels à Casablanca",
+      en: "Industrial hoses in Casablanca",
+      ar: "أنابيب صناعية بالدار البيضاء"
+    },
     kicker: {
-      fr: "Casablanca · depuis plus de 25 ans",
-      en: "Casablanca · for more than 25 years",
-      ar: "الدار البيضاء · منذ أكثر من 25 سنة"
+      fr: "Depuis plus de 25 ans",
+      en: "For more than 25 years",
+      ar: "منذ أكثر من 25 سنة"
+    },
+    hose: {
+      fr: "Tuyau industriel bleu en forme de S avec raccords métalliques, SONOTIC Casablanca",
+      en: "Blue industrial hose shaped like an S with metal couplings, SONOTIC Casablanca",
+      ar: "أنبوب صناعي أزرق على شكل حرف S بوصلات معدنية، سونوتيك الدار البيضاء"
     },
     title: {
       fr: [
@@ -259,6 +269,21 @@ export const translations = {
       fr: "Aucun produit ne correspond. Essayez un autre mot, ou décrivez-nous votre besoin.",
       en: "No product matches. Try another word, or tell us what you need.",
       ar: "لا يوجد منتج مطابق. جربوا كلمة أخرى أو أخبرونا بحاجتكم."
+    },
+    ranges: {
+      fr: "Nos gammes",
+      en: "Our ranges",
+      ar: "مجموعاتنا"
+    },
+    uses: {
+      fr: "Utilisations",
+      en: "Uses",
+      ar: "الاستعمالات"
+    },
+    choose: {
+      fr: "Bien choisir",
+      en: "How to choose",
+      ar: "كيف تختارون"
     },
     related: {
       fr: "Dans la même famille",

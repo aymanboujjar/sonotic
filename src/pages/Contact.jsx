@@ -7,6 +7,7 @@ import Page from '../components/Page'
 import PageHeader from '../components/PageHeader'
 import ContactForm from '../components/ContactForm'
 import OpeningHours from '../components/OpeningHours'
+import Faq from '../components/Faq'
 import PipeButton from '../components/PipeButton'
 
 const CopyButton = ({ value }) => {
@@ -87,14 +88,7 @@ const Contact = () => {
         </div>
       </section>
 
-      <section className="light faq">
-        <div className="wrap">
-          <h2 className="serif rv">{t(contact.faq)}</h2>
-          <div>
-            {faq.map(({ q, a }) => <details key={q.fr}><summary>{t(q)}</summary><p>{t(a)}</p></details>)}
-          </div>
-        </div>
-      </section>
+      <Faq title={t(contact.faq)} items={faq} />
     </Page>
   )
 }

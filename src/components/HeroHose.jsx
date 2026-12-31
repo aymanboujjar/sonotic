@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { useLanguage } from '../contexts/LanguageContext'
+import { translations } from '../data/translations'
 import { HEIGHT, WIDTH, createHose, textureCoordinates } from './hosePhysics'
 import picture from '../assets/hero-hose.webp'
 
@@ -63,7 +64,7 @@ const createRenderer = (canvas, image) => {
 
 // The S-shaped hose: it sways under the pointer, and can be pulled longer or pushed shorter; it springs back.
 const HeroHose = () => {
-  const { selectedLanguage } = useLanguage()
+  const { selectedLanguage, t } = useLanguage()
   const boxRef = useRef(null)
   const imageRef = useRef(null)
   const canvasRef = useRef(null)
@@ -135,7 +136,7 @@ const HeroHose = () => {
   return (
     <div className="sbox rv" ref={boxRef}>
       <div className="glow" />
-      <img ref={imageRef} className="s" src={picture} width={WIDTH} height={HEIGHT} alt="SONOTIC" draggable="false" data-pipe-start />
+      <img ref={imageRef} className="s" src={picture} width={WIDTH} height={HEIGHT} alt={t(translations.home.hose)} fetchpriority="high" draggable="false" data-pipe-start />
       <canvas ref={canvasRef} aria-hidden="true" />
     </div>
   )

@@ -1,12 +1,13 @@
 import { EMAIL, OPENING, SITE_URL } from './company'
 import { faq } from './faq'
 import products from './products.json'
+import { ranges } from './ranges'
 import { translations } from './translations'
 
 // One source for the <head> of every page: used by SEOHead in the browser and by the build-time prerender.
 export const LANGUAGES = ['fr', 'en', 'ar']
 const LOCALES = { fr: 'fr_MA', en: 'en_US', ar: 'ar_MA' }
-const SHOP_PHOTO = '/assets/home.jpeg'
+const SHOP_PHOTO = '/assets/magasin-sonotic-casablanca.jpg'
 const STORE_ID = `${SITE_URL}/#store`
 
 export const basename = (lang) => (lang === 'fr' ? '' : `/${lang}`)
@@ -14,11 +15,11 @@ export const languageOf = (pathname) => LANGUAGES.find((l) => l !== 'fr' && (pat
 // '/en' and '/en/products' for English, no trailing slash except the French home page.
 export const localPath = (path, lang) => (path === '/' ? basename(lang) || '/' : basename(lang) + path)
 
-export const PATHS = ['/', '/products', '/about', '/contact', ...products.map((p) => `/products/${p.id}`)]
+export const PATHS = ['/', '/products', '/about', '/contact', ...ranges.map((r) => r.path), ...products.map((p) => `/products/${p.id}`)]
 
 const meta = {
   '/': {
-    title: { fr: 'Tuyaux industriels à Casablanca', en: 'Industrial hoses in Casablanca', ar: 'أنابيب صناعية بالدار البيضاء' },
+    title: { fr: 'Tuyaux industriels, raccords, caoutchouc à Casablanca', en: 'Industrial hoses, couplings and rubber in Casablanca', ar: 'أنابيب صناعية ووصلات ومطاط بالدار البيضاء' },
     desc: { fr: 'SONOTIC importe et distribue tuyaux industriels, raccords, colliers et tapis en caoutchouc. Magasin à Casablanca, livraison dans tout le Maroc.', en: 'SONOTIC imports and distributes industrial hoses, couplings, clamps and rubber mats. Shop in Casablanca, delivery across Morocco.', ar: 'سونوتيك: استيراد وتوزيع الأنابيب الصناعية والوصلات والأطواق والبسط المطاطية. متجر بالدار البيضاء وتوصيل إلى كل المغرب.' },
   },
   '/products': {
@@ -59,23 +60,33 @@ const store = {
   areaServed: { '@type': 'Country', name: 'Maroc' },
   contactPoint: [
     { '@type': 'ContactPoint', contactType: 'customer service', telephone: '+212522244993' },
+    { '@type': 'ContactPoint', contactType: 'customer service', telephone: '+212662823351' },
     { '@type': 'ContactPoint', contactType: 'WhatsApp', telephone: '+212661748378', url: 'https://wa.me/212661748378' },
   ],
   openingHoursSpecification: OPENING.flatMap(({ days, hours }) => hours.map(([opens, closes]) => (
     { '@type': 'OpeningHoursSpecification', dayOfWeek: days.map((d) => DAYS[d]), opens: clock(opens), closes: clock(closes) }
   ))),
   knowsAbout: ['Tuyaux industriels', 'Tuyaux air comprimé', 'Tuyaux d’aspiration', 'Raccords', 'Colliers de serrage', 'Tapis en caoutchouc'],
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Catalogue SONOTIC',
+    url: `${SITE_URL}/products`,
+    itemListElement: ranges.map((r) => ({ '@type': 'OfferCatalog', name: r.name.fr, url: SITE_URL + r.path })),
+  },
 }
 
 export const pageSeo = (path, lang) => {
   const product = products.find((p) => path === `/products/${p.id}`)
-  const page = meta[path]
+  const range = ranges.find((r) => path === r.path)
+  const page = range ? { title: range.name, desc: range.desc } : meta[path]
   if (!product && !page) return null
   return {
-    title: `${product ? product.name[lang] + productTitle[lang] : page.title[lang]} | SONOTIC`,
+    title: `${product || range ? (product ?? range).name[lang] + productTitle[lang] : page.title[lang]} | SONOTIC`,
     description: product ? product.desc[lang] + productDesc[lang] : page.desc[lang],
-    image: SITE_URL + encodeURI(product ? product.image : SHOP_PHOTO),
+    image: SITE_URL + ((product ?? range?.products[0])?.image ?? SHOP_PHOTO),
+    imageAlt: (product ?? range?.products[0])?.alt[lang] ?? translations.about.photo[lang],
     product,
+    range,
   }
 }
 
@@ -85,11 +96,12 @@ const structuredData = (path, lang, seo) => {
   const { nav } = translations
   const crumbs = [crumb(1, '/', nav.home[lang])]
   if (seo.product) crumbs.push(crumb(2, '/products', nav.products[lang]), crumb(3, path, seo.product.name[lang]))
+  else if (seo.range) crumbs.push(crumb(2, '/products', nav.products[lang]), crumb(3, path, seo.range.name[lang]))
   else if (path !== '/') crumbs.push(crumb(2, path, nav[path.slice(1)][lang]))
 
   // No Product type: without a price or reviews Search Console reports it as invalid.
   const page = {
-    '@type': { '/products': 'CollectionPage', '/about': 'AboutPage', '/contact': 'ContactPage' }[path] ?? (seo.product ? 'ItemPage' : 'WebPage'),
+    '@type': { '/products': 'CollectionPage', '/about': 'AboutPage', '/contact': 'ContactPage' }[path] ?? (seo.product ? 'ItemPage' : seo.range ? 'CollectionPage' : 'WebPage'),
     '@id': url,
     url,
     name: seo.title,
@@ -97,15 +109,17 @@ const structuredData = (path, lang, seo) => {
     inLanguage: lang,
     isPartOf: { '@id': `${SITE_URL}/#website` },
     about: { '@id': STORE_ID },
-    primaryImageOfPage: { '@type': 'ImageObject', url: seo.image },
+    primaryImageOfPage: { '@type': 'ImageObject', url: seo.image, contentUrl: seo.image, caption: seo.imageAlt },
   }
   const graph = [store, { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, url: `${SITE_URL}/`, name: 'SONOTIC', inLanguage: LANGUAGES, publisher: { '@id': STORE_ID } }, page]
   if (crumbs.length > 1) graph.push({ '@type': 'BreadcrumbList', itemListElement: crumbs })
-  if (path === '/products') {
-    graph.push({ '@type': 'ItemList', numberOfItems: products.length, itemListElement: products.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name[lang], url: SITE_URL + localPath(`/products/${p.id}`, lang) })) })
+  const listed = path === '/products' ? products : seo.range?.products
+  if (listed) {
+    graph.push({ '@type': 'ItemList', numberOfItems: listed.length, itemListElement: listed.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name[lang], url: SITE_URL + localPath(`/products/${p.id}`, lang) })) })
   }
-  if (path === '/contact') {
-    graph.push({ '@type': 'FAQPage', inLanguage: lang, mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q[lang], acceptedAnswer: { '@type': 'Answer', text: a[lang] } })) })
+  const questions = path === '/contact' ? faq : seo.range?.faq
+  if (questions) {
+    graph.push({ '@type': 'FAQPage', inLanguage: lang, mainEntity: questions.map(({ q, a }) => ({ '@type': 'Question', name: q[lang], acceptedAnswer: { '@type': 'Answer', text: a[lang] } })) })
   }
   return { '@context': 'https://schema.org', '@graph': graph }
 }
@@ -117,7 +131,7 @@ export const headTags = (path, lang) => {
   if (!seo) return '<title data-seo>SONOTIC</title><meta data-seo name="robots" content="noindex">'
   const url = SITE_URL + localPath(path, lang)
   const tag = (name, attributes) => `<${name} data-seo ${Object.entries(attributes).map(([k, v]) => `${k}="${escape(v)}"`).join(' ')}>`
-  const og = { type: 'website', site_name: 'SONOTIC', title: seo.title, description: seo.description, url, image: seo.image, locale: LOCALES[lang] }
+  const og = { type: 'website', site_name: 'SONOTIC', title: seo.title, description: seo.description, url, image: seo.image, 'image:alt': seo.imageAlt, locale: LOCALES[lang] }
   return [
     `<title data-seo>${escape(seo.title)}</title>`,
     tag('meta', { name: 'description', content: seo.description }),

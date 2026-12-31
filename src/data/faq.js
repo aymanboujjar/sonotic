@@ -19,6 +19,6 @@ export const faq = [
   },
   {
     q: { fr: 'Comment contacter SONOTIC ?', en: 'How do I contact SONOTIC?', ar: 'كيف أتواصل مع سونوتيك؟' },
-    a: { fr: 'Par téléphone au 05 22 24 49 93, par WhatsApp au 06 61 74 83 78 ou par email à sonotic@hotmail.com.', en: 'By phone on +212 522 24 49 93, on WhatsApp at +212 661 74 83 78, or by email at sonotic@hotmail.com.', ar: 'عبر الهاتف ‎+212 522 24 49 93، أو واتساب ‎+212 661 74 83 78، أو البريد الإلكتروني sonotic@hotmail.com.' },
+    a: { fr: 'Par téléphone au 05 22 24 49 93 ou au 06 62 82 33 51, par WhatsApp au 06 61 74 83 78 ou par email à sonotic@hotmail.com.', en: 'By phone on +212 522 24 49 93 or +212 662 82 33 51, on WhatsApp at +212 661 74 83 78, or by email at sonotic@hotmail.com.', ar: 'عبر الهاتف ‎+212 522 24 49 93 أو ‎+212 662 82 33 51، أو واتساب ‎+212 661 74 83 78، أو البريد الإلكتروني sonotic@hotmail.com.' },
   },
 ]

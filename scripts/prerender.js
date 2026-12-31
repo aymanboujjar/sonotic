@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url'
 
 process.env.NODE_ENV = 'production' // quiet, fast React build; must be set before the import
 
-const { EMAIL, LANGUAGES, PATHS, SITE_URL, faq, headTags, localPath, pageSeo, products, render } =
+const { EMAIL, LANGUAGES, PATHS, SITE_URL, faq, headTags, localPath, pageSeo, products, ranges, render } =
   await import(pathToFileURL('dist-ssr/entry-server.js').href)
 
 const write = (file, content) => {
@@ -34,8 +34,8 @@ for (const lang of LANGUAGES) {
 
 const alternates = (path) => LANGUAGES.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE_URL}${localPath(path, l)}"/>`).join('\n')
 write('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${PATHS.flatMap((path) => LANGUAGES.map((lang) => `  <url>\n    <loc>${SITE_URL}${localPath(path, lang)}</loc>\n${alternates(path)}\n  </url>`)).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${PATHS.flatMap((path) => LANGUAGES.map((lang) => `  <url>\n    <loc>${SITE_URL}${localPath(path, lang)}</loc>\n${alternates(path)}\n    <image:image><image:loc>${pageSeo(path, lang).image}</image:loc></image:image>\n  </url>`)).join('\n')}
 </urlset>
 `)
 
@@ -47,6 +47,7 @@ SONOTIC SARLAU, créée en 2016 sur la base de plus de 25 ans d'expertise.
 
 - Adresse : 56, Rue des Gaves (Roches Noires), Casablanca 20290, Maroc
 - Téléphone : +212 522 24 49 93
+- Mobile : +212 662 82 33 51
 - WhatsApp : +212 661 74 83 78
 - Email : ${EMAIL}
 
@@ -54,13 +55,17 @@ SONOTIC SARLAU, créée en 2016 sur la base de plus de 25 ans d'expertise.
 
 ${['/', '/products', '/about', '/contact'].map((p) => `- [${pageSeo(p, 'fr').title}](${SITE_URL}${p}): ${pageSeo(p, 'fr').description}`).join('\n')}
 
+## Gammes
+
+${ranges.map((r) => `- [${r.name.fr}](${SITE_URL}${r.path}): ${r.desc.fr}`).join('\n')}
+
 ## Produits
 
-${products.map((p) => `- [${p.name.fr}](${SITE_URL}/products/${p.id}): ${p.desc.fr}`).join('\n')}
+${products.map((p) => `- [${p.name.fr}](${SITE_URL}/products/${p.id}): ${p.desc.fr}${p.uses ? ` Utilisations : ${p.uses.fr.join(', ')}. ${p.tip.fr}` : ''}`).join('\n')}
 
 ## Questions fréquentes
 
-${faq.map(({ q, a }) => `### ${q.fr}\n\n${a.fr}`).join('\n\n')}
+${[...faq, ...ranges.flatMap((r) => r.faq)].map(({ q, a }) => `### ${q.fr}\n\n${a.fr}`).join('\n\n')}
 
 ## Autres langues
 

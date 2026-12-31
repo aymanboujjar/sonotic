@@ -1,12 +1,13 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { Link, useLocation, useSearchParams } from 'react-router-dom'
+import { useLocation, useSearchParams } from 'react-router-dom'
 import { useLanguage } from '../contexts/LanguageContext'
 import { translations } from '../data/translations'
 import { pad } from '../data/company'
 import products from '../data/products.json'
 import Page from '../components/Page'
 import PageHeader from '../components/PageHeader'
-import ProductPhoto from '../components/ProductPhoto'
+import ProductCard from '../components/ProductCard'
+import RangeLinks from '../components/RangeLinks'
 import CtaSection from '../components/CtaSection'
 
 // Ignores case, accents, Arabic hamza/shadda, apostrophe style and dots (S.B.R = sbr).
@@ -46,16 +47,6 @@ const FilterTabs = ({ value, onChange }) => {
   )
 }
 
-const Card = ({ to, photo, label, name }) => (
-  <Link to={to} className="rv">
-    {photo}
-    <div className="meta">
-      <div><span className="mono">{label}</span><h3>{name}</h3></div>
-      <span className="go"><span className="ar" aria-hidden="true">→</span></span>
-    </div>
-  </Link>
-)
-
 const Products = () => {
   const { t } = useLanguage()
   const { nav, products: text } = translations
@@ -91,11 +82,9 @@ const Products = () => {
           </div>
           {!visible.length && <p className="none" role="status">{t(text.none)}</p>}
           <div className="pgrid">
-            {visible.map((p) => (
-              <Card key={p.id} to={`/products/${p.id}`} photo={<ProductPhoto product={p} />}
-                label={`N°${pad(products.indexOf(p) + 1)} · ${t(text.cats[p.cat])}`} name={t(p.name)} />
-            ))}
+            {visible.map((p) => <ProductCard key={p.id} product={p} />)}
           </div>
+          <RangeLinks />
         </div>
       </section>
       <CtaSection />

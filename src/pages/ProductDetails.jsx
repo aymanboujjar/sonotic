@@ -3,6 +3,7 @@ import { useLanguage } from '../contexts/LanguageContext'
 import { translations } from '../data/translations'
 import { pad, whatsappUrl } from '../data/company'
 import products from '../data/products.json'
+import { rangeOf } from '../data/ranges'
 import Page from '../components/Page'
 import { Crumbs } from '../components/PageHeader'
 import PipeButton from '../components/PipeButton'
@@ -34,6 +35,7 @@ const ProductDetails = () => {
   const place = family.indexOf(product)
   // The products that follow in the family, wrapping around, so every sheet shows different ones.
   const related = [...family.slice(place + 1), ...family.slice(0, place)].slice(0, 4)
+  const range = rangeOf(product)
   const at = (offset) => products[(index + offset + products.length) % products.length]
 
   return (
@@ -42,7 +44,7 @@ const ProductDetails = () => {
         <div className="wrap">
           <Crumbs links={[{ to: '/', label: t(nav.home) }, { to: '/products', label: t(nav.products) }]} current={name} />
           <div className="sh" style={{ marginTop: 28 }}>
-            <ProductPhoto product={product} alt={name} className="rv" eager />
+            <ProductPhoto product={product} className="rv" eager />
             <div>
               <span className="mono" style={{ color: 'var(--sky)' }}>N°{pad(index + 1)} — {t(text.cats[product.cat])}</span>
               <h1 className="serif rv d1">{name}</h1>
@@ -63,11 +65,17 @@ const ProductDetails = () => {
       <section className="light sp">
         <span className="node" data-node data-end style={{ top: 56 }} />
         <div className="wrap">
+          {product.uses && (
+            <div className="use rv">
+              <div><h2 className="serif">{t(text.uses)}</h2><ul>{t(product.uses).map((use) => <li key={use}>{use}</li>)}</ul></div>
+              <div><h2 className="serif">{t(text.choose)}</h2><p>{t(product.tip)}</p></div>
+            </div>
+          )}
           {related.length > 1 && (
             <div className="fam">
               <div className="fam-h">
                 <h2 className="serif rv">{t(text.related)}</h2>
-                <Link className="wl" to={`/products?cat=${product.cat}`}>{t(text.seeRange)} <span className="ar" aria-hidden="true">→</span></Link>
+                <Link className="wl" to={range?.path ?? `/products?cat=${product.cat}`}>{t(text.seeRange)} <span className="ar" aria-hidden="true">→</span></Link>
               </div>
               <div className="fam-g">
                 {related.map((p) => <Link key={p.id} to={`/products/${p.id}`} className="rv"><ProductPhoto product={p} /><b>{t(p.name)}</b></Link>)}

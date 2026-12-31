@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useLanguage } from '../contexts/LanguageContext'
 import { translations } from '../data/translations'
 import { EMAIL, whatsappUrl } from '../data/company'
-import products from '../data/products.json'
+import { ranges } from '../data/ranges'
 import Brand from './Brand'
 
 const casablancaTime = () =>
@@ -37,7 +37,7 @@ const Footer = () => {
           </div>
           <div>
             <h4 className="mono">{t(nav.products)}</h4>
-            {products.slice(0, 5).map((p) => <Link key={p.id} to={`/products/${p.id}`}>{t(p.name)}</Link>)}
+            {ranges.map((range) => <Link key={range.slug} to={range.path}>{t(range.name)}</Link>)}
           </div>
           <div>
             <h4 className="mono">{t(nav.contact)}</h4>

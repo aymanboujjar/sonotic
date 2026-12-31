@@ -28,8 +28,8 @@ const Home = () => {
         <div className="wrap hero-g">
           <HeroHose />
           <div className="htxt">
-            <div className="kick rv"><span className="mono" style={{ color: 'var(--sky)' }}>SONOTIC SARLAU</span><span className="mono">{t(home.kicker)}</span></div>
             <h1 className="serif words" key={selectedLanguage}>
+              <span className="kick"><span className="mono">{t(home.trade)}</span> <span className="mono">{t(home.kicker)}</span></span>{' '}
               {t(home.title).map((word, i) => <span key={word}><span className={`w w${i + 1}${i === 2 ? ' sky' : ''}`}>{word}</span> </span>)}
             </h1>
             <p className="lead rv d1">{t(home.lead)}</p>
