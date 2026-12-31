@@ -94,11 +94,6 @@ export const translations = {
       en: "Products in catalogue",
       ar: "منتجات في الكتالوج"
     },
-    figure: {
-      fr: "Le point de départ",
-      en: "The starting point",
-      ar: "نقطة الانطلاق"
-    },
     kicker: {
       fr: "Casablanca · depuis plus de 25 ans",
       en: "Casablanca · for more than 25 years",

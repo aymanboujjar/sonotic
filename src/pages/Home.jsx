@@ -4,7 +4,7 @@ import { translations } from '../data/translations'
 import { materials, sectors } from '../data/sections'
 import { pad } from '../data/company'
 import products from '../data/products.json'
-import logo from '../assets/logo-mark.png'
+import hose from '../assets/hero-hose.webp'
 import Page from '../components/Page'
 import PipeButton from '../components/PipeButton'
 import ProductRack from '../components/ProductRack'
@@ -30,8 +30,7 @@ const Home = () => {
         <div className="wrap hero-g">
           <div className="sbox rv">
             <div className="glow" />
-            <img className="s" src={logo} alt="SONOTIC" data-pipe-start />
-            <div className="tagS"><span className="mono">FIG. S</span><span className="mono" style={{ color: '#fff' }}>{t(home.figure)}</span></div>
+            <img className="s" src={hose} width="900" height="1153" alt="SONOTIC" data-pipe-start />
           </div>
           <div className="htxt">
             <div className="kick rv"><span className="mono" style={{ color: 'var(--sky)' }}>SONOTIC SARLAU</span><span className="mono">{t(home.kicker)}</span></div>

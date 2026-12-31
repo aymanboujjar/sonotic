@@ -50,7 +50,9 @@ const draw = (host, page) => {
   let start = { x: nodes[0].x, y: HEADER_HEIGHT }
   if (logo) {
     const { x, y } = positionIn(logo, page)
-    start = { x: x + logo.offsetWidth * 0.06, y: y + logo.offsetHeight * 0.86, fromLogo: true }
+    // The hose has a coupling at the bottom left and one at the top right: leave by the one on the pipe's side.
+    const [across, down] = nodes[0].x > x + logo.offsetWidth / 2 ? [0.92, 0.12] : [0.08, 0.86]
+    start = { x: x + logo.offsetWidth * across, y: y + logo.offsetHeight * down, fromLogo: true }
   }
 
   const d = pathThrough([start, ...nodes], Math.min(46, width * 0.04))
